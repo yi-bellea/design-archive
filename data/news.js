@@ -11,6 +11,11 @@ let designNews = [
     summary: "Framer가 저장한 프롬프트를 일정·게시·배포·브랜치 병합·댓글·A/B 테스트·폼 제출로 실행하는 Automations와 Notion·Slack 커넥터, Slack에서 분석 조회와 CMS 수정을 요청하는 Framer Agent 흐름을 공개했습니다.", impact: "반복 작업은 Agent 채팅에서 먼저 검증한 뒤 정확한 페이지·CMS·기간·출력 형식으로 범위를 좁혀 자동화하고, 필요한 Edit·Publish·Code 권한만 켜는 순서가 안전합니다. 디자이너는 첫 수동 실행과 Runs 기록을 확인하고, Slack에서 받은 CMS·레이아웃 변경은 브랜치 미리보기와 캔버스에서 사람이 검수한 뒤 병합·게시해야 합니다.", tags: ["#Framer", "#자동화", "#커넥터", "#웹운영"]
   },
   {
+    kind: "새 기능", title: "Illustrator AI Assistant — 프리플라이트·레이어 정리·반복 제작을 스킬로", category: "AI 디자인 뉴스", source: "Adobe", publishedAt: "2026-11-23", collectedAt: "2026-11-30",
+    url: "https://helpx.adobe.com/illustrator/desktop/use-ai-assistant/automate-tasks-using-ai-assistant.html", thumbnail: "https://helpx-prod.scene7.com/is/image/HelpxProdLoc/Ai-Illustrator-Assistant-?$pjpeg$=&jpegSize=300&wid=1920",
+    summary: "Adobe가 Illustrator AI Assistant 베타에 자연어 기반 다단계 제작 자동화와 재사용 Skills를 공개했습니다. 첨부 파일의 스타일 자원 추출, CSV·XLSX 기반 아트보드 변형, 인쇄 프리플라이트, 레이어·아트보드 정리, 벡터 생성·리컬러·내보내기를 실행하고 작업 단계와 확인 요청을 패널에서 검토할 수 있습니다.", impact: "실무에서는 원본 파일·브리프 연결→Assistant steps로 실행 계획 확인→프리플라이트·레이어 정리 같은 제한된 작업 실행→반복 절차를 `/` 스킬로 저장→결과 검수 순으로 쓰는 편이 안전합니다. 사람은 색상 모드·별색·폰트·오버프린트·재단선, 레이어 네이밍, 생성 벡터 품질, 현지화 문구와 내보내기 경로를 승인해야 하며 같은 오브젝트를 동시에 편집하지 않아야 합니다.", tags: ["#Illustrator", "#AIAssistant", "#프리플라이트", "#디자인자동화"]
+  },
+  {
     kind: "새 기능", title: "Canva MCP 영상 생성 — 채팅의 브리프를 편집 가능한 브랜드 영상으로", category: "AI 디자인 뉴스", source: "Canva", publishedAt: "2026-11-23", collectedAt: "2026-11-25",
     url: "https://www.canva.com/newsroom/news/canva-mcp-video-generation/", thumbnail: "https://content-management-files.canva.com/04d1eed5-8056-4943-891c-c0b742ac5e45/Canva_VideoGen_Newsroom_Banner_2880x880_A_centre-safe.png",
     summary: "Canva가 Claude·ChatGPT의 MCP 연결에서 브랜드 자산과 브리프로 Seedance 2.5 기반 영상을 만들고, 생성 전 타임라인 계획 승인·제품 참조 고정·Magic Layers·배경 제거·사이드 패널 편집을 거쳐 Canva 영상 편집기로 넘기는 기능을 공개했습니다.", impact: "콘텐츠 제작은 채널·길이·제품 기준이 담긴 브리프→브랜드 자산 첨부→샷별 시간 계획 승인→생성→자막·레이아웃·레이어 편집 순으로 구성할 수 있습니다. 사람은 생성 전에 메시지와 샷 구성을 승인하고, 이후 제품 형태·라벨·브랜드 톤·접근 가능한 자막·사용 권리를 검수해야 합니다.", tags: ["#CanvaMCP", "#영상생성", "#MagicLayers", "#브랜드콘텐츠"]
