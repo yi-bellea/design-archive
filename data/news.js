@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma 워크스페이스 배포 — 템플릿·에이전트 스킬을 조직 단위 자산으로", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-11-30", collectedAt: "2026-12-01",
+    url: "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma", thumbnail: "https://help.figma.com/hc/article_attachments/42695051528343",
+    summary: "Figma가 Enterprise 플랜에서 FigJam·Slides·Make 템플릿과 커스텀 에이전트 스킬을 기존 팀·조직 범위에 이어 워크스페이스에도 게시하는 기능을 배포했습니다. 원본 파일의 위치와 공유 권한이 배포 범위를 결정하며, 게시한 자산은 Manage skills에서 업데이트·비활성화·배포 해제할 수 있습니다.", impact: "디자인 조직은 비평·UX 카피·접근성·디자인 시스템 감사 스킬을 팀 실험→워크스페이스 표준→조직 공통 자산 순으로 승격시키고, 소스 파일·소유자·버전·적용 대상을 함께 관리할 수 있습니다. 사람은 게시 전에 지침의 브랜드 톤·접근성 기준, 커넥터 권한, 단일 프롬프트에서 첫 번째 스킬만 호출되는 제약, 템플릿의 반응형·디자인 토큰 재현도를 검수해야 합니다.", tags: ["#FigmaSkills", "#워크스페이스", "#디자인시스템", "#AI거버넌스"]
+  },
+  {
     kind: "새 기능", title: "Claude Code MCP 스킬 — 서버가 제공한 디자인 절차를 / 메뉴에서 직접 호출", category: "AI 디자인 뉴스", source: "Anthropic GitHub", publishedAt: "2026-11-25", collectedAt: "2026-11-27",
     url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.332", thumbnail: "https://opengraph.githubassets.com/1/anthropics/claude-code",
     summary: "Anthropic 공식 Claude Code v2.1.332가 연결된 MCP 서버가 제공하는 스킬을 베타로 불러와 `/` 메뉴에 `server:skill` 형식으로 표시하고, 스킬 로딩 중 인라인 셸 명령을 `PreSkillShellCommand` 훅으로 거부할 수 있게 했습니다. Claude Code는 상업 약관 적용 소프트웨어이며 저장소 코드는 재배포형 오픈소스 라이선스가 아닙니다.", impact: "Claude Code를 최신 버전으로 갱신한 뒤 신뢰할 MCP 서버 연결→`server:skill`의 출처·유지보수·권한 확인→frontend-design→critique→accessibility→handoff 순으로 호출하면 서버가 제공한 지침·리소스를 입력으로 코드·디자인 산출물을 만들 수 있습니다. 베타 기능이고 연결된 서버에만 의존하므로 사람은 서버 신뢰도, 셸 명령, 디자인 시스템 일치, 시각 품질·접근성·개발 사양을 단계마다 승인해야 합니다.", tags: ["#ClaudeCode", "#MCP", "#AgentSkills", "#디자인워크플로"]
