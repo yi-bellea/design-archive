@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Framer Agent 디자인 컨트롤 — 대화 안에서 간격·색·폰트·모션을 직접 조정", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-11-30", collectedAt: "2026-12-02",
+    url: "https://www.framer.com/updates/agents-design-controls", thumbnail: "https://framerusercontent.com/images/HdU9n56zhBEIUXFdTprwfuDYXAE.png?width=1600&height=900",
+    summary: "Framer Agent가 시각 변경 요청에 Properties 패널과 같은 간격·색·폰트·그림자·트랜지션 컨트롤을 채팅 안에 표시하고, 여러 레이어를 동시에 조정하는 맞춤 컨트롤도 만들 수 있게 됐습니다.", impact: "웹 UI 탐색은 에이전트에 방향을 요청한 뒤 수치 컨트롤로 토큰 후보를 미세 조정하고, 반복 요소에 같은 값을 적용하는 순서로 짧아집니다. 사람은 반응형 구간, 디자인 시스템 변수 연결, 대비·포커스, 모션 감소 설정과 전체 페이지 일관성을 캔버스와 실제 미리보기에서 검수해야 합니다.", tags: ["#Framer", "#AI에이전트", "#디자인컨트롤", "#웹디자인"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Figma 호주 AI 협업 조사 — 생성량보다 수정 비용·사람 승인에 병목", category: "AI 디자인 뉴스", source: "Figma", publishedAt: "2026-12-01", collectedAt: "2026-12-02",
+    url: "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma와 YouGov가 호주 지식근로자 1,012명과 의사결정자 200명을 조사한 결과, 리더의 78%는 AI 이후 산출량 증가를 봤지만 59%는 AI 결과 수정이 가장 많은 시간을 쓰는 일 중 하나라고 답했습니다. 응답자는 업무 시간의 33%를 AI 생성물 제작·검토에 쓰고, 27~28%는 문서화된 사람 승인 없이 결과를 공개한 경험이 있다고 답했습니다.", impact: "AI 제작 효율을 생성량만으로 평가하지 말고 수정 시간, 디자인 시스템 이탈, 승인 기록, 최종 품질을 함께 측정해야 합니다. UI·브랜드·콘텐츠 팀은 에이전트 초안→동료 비평→접근성·브랜드 검사→책임자 승인 순서를 고정하고, 사람의 취향·판단이 필요한 차별화 구간을 자동화 범위 밖에 남길 근거로 활용할 수 있습니다.", tags: ["#Figma", "#AI협업", "#사람검수", "#디자인운영"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Canva Cut Through 2026 — AI 대량 제작 시대의 브랜드 일관성 격차", category: "디자인 일반", source: "Canva", publishedAt: "2026-12-01", collectedAt: "2026-12-02",
+    url: "https://www.canva.com/newsroom/news/cut-through-report-1/", thumbnail: "https://content-management-files.canva.com/bffb1947-5d9c-437a-a7ae-d75a0d19dbf7/B2BC26031-CutThrough-Newsroom01-Banner.png",
+    summary: "Canva와 Harris Poll이 7개 시장 2,827명을 조사한 결과, 소비자 74%는 지나치게 AI 생성처럼 보이는 브랜드에 흥미를 잃고 79%는 손으로 만든 듯 인간적인 콘텐츠에 끌린다고 답했습니다. 리더의 92%가 브랜드 일관성을 중요 과제로 보지만 가이드·승인 템플릿·교육·공용 자산 라이브러리를 갖춘 조직은 절반 안팎에 머물렀습니다.", impact: "AI로 콘텐츠 수량을 늘리기 전에 브랜드 가이드→승인 템플릿→공용 자산→비디자이너 교육→최종 크리에이티브 검수 순으로 기반을 구축해야 합니다. 브랜드·콘텐츠 팀은 생성물의 톤·시각 차별성·채널 일관성을 사람이 승인하고, 생산량 외에 수정률·정렬 속도·신뢰 지표를 함께 추적할 근거로 쓸 수 있습니다.", tags: ["#Canva", "#브랜드일관성", "#AI콘텐츠", "#디자인리서치"]
+  },
+  {
     kind: "새 기능", title: "Figma 워크스페이스 배포 — 템플릿·에이전트 스킬을 조직 단위 자산으로", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-11-30", collectedAt: "2026-12-01",
     url: "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma", thumbnail: "https://help.figma.com/hc/article_attachments/42695051528343",
     summary: "Figma가 Enterprise 플랜에서 FigJam·Slides·Make 템플릿과 커스텀 에이전트 스킬을 기존 팀·조직 범위에 이어 워크스페이스에도 게시하는 기능을 배포했습니다. 원본 파일의 위치와 공유 권한이 배포 범위를 결정하며, 게시한 자산은 Manage skills에서 업데이트·비활성화·배포 해제할 수 있습니다.", impact: "디자인 조직은 비평·UX 카피·접근성·디자인 시스템 감사 스킬을 팀 실험→워크스페이스 표준→조직 공통 자산 순으로 승격시키고, 소스 파일·소유자·버전·적용 대상을 함께 관리할 수 있습니다. 사람은 게시 전에 지침의 브랜드 톤·접근성 기준, 커넥터 권한, 단일 프롬프트에서 첫 번째 스킬만 호출되는 제약, 템플릿의 반응형·디자인 토큰 재현도를 검수해야 합니다.", tags: ["#FigmaSkills", "#워크스페이스", "#디자인시스템", "#AI거버넌스"]
