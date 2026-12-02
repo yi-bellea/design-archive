@@ -1,6 +1,16 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Webflow MCP 2.3 — 공유 라이브러리·캠페인·성능 결과를 에이전트에서", category: "AI 디자인 뉴스", source: "Webflow", publishedAt: "2026-12-02", collectedAt: "2026-12-03",
+    url: "https://webflow.com/updates/mcp-libraries-app-cards", thumbnail: "https://cdn.prod.website-files.com/687e8d1b96312cc631cafec7/6b0ecf43d31766b34e605f05_MCP%202.3.png",
+    summary: "Webflow MCP가 공유 라이브러리 사용, 컴포넌트 링크·컬렉션 필터·정렬 속성 설정, 슬롯 내부 요소 읽기, 사이트 성능 감사, 캠페인 생성·개인화·결과 확인을 지원합니다. CMS 표·Analyze 차트·에셋 갤러리·페이지 카드는 Claude·Grok Build·ChatGPT의 사이드 패널과 전체 화면에 표시할 수 있습니다.", impact: "웹 제작은 공유 라이브러리와 컴포넌트 규칙 확인→에이전트로 페이지·캠페인 초안 생성→성능 감사와 결과 카드 확인→Webflow 캔버스에서 승인 순으로 연결할 수 있습니다. 사람은 컴포넌트 속성·슬롯 제약, 반응형 레이아웃, 타깃 조건, 접근성, 분석 지표와 게시 범위를 검수해야 합니다.", tags: ["#WebflowMCP", "#공유라이브러리", "#웹디자인", "#캠페인운영"]
+  },
+  {
+    kind: "새 기능", title: "Framer MCP 현지화 — 외부 AI 도구에서 다국어 사이트 번역", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-12-02", collectedAt: "2026-12-03",
+    url: "https://www.framer.com/updates/localization-via-mcp", thumbnail: "https://framerusercontent.com/images/5KMXXT584lQQVmrjeyMHagy86FU.png?lossless=1&width=1600&height=900",
+    summary: "Framer MCP가 현지화를 지원해 Codex·Claude·Cursor 같은 외부 AI 도구에서 Framer 사이트의 번역 작업을 실행할 수 있게 됐습니다. Framer 내부 Agent의 AI 현지화 기능도 함께 확장됐습니다.", impact: "현지화는 원문·대상 로케일·브랜드 용어 규칙 지정→MCP로 번역 적용→Localization 화면에서 검토→게시 순으로 운영할 수 있습니다. 사람은 고유명사와 UX 카피, 줄바꿈·텍스트 확장, RTL·지역 형식, 이미지 대체 텍스트, 현지화된 경로와 검색 노출을 언어별 실제 화면에서 확인해야 합니다.", tags: ["#FramerMCP", "#현지화", "#UX라이팅", "#다국어웹"]
+  },
+  {
     kind: "새 기능", title: "Framer Agent 디자인 컨트롤 — 대화 안에서 간격·색·폰트·모션을 직접 조정", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-11-30", collectedAt: "2026-12-02",
     url: "https://www.framer.com/updates/agents-design-controls", thumbnail: "https://framerusercontent.com/images/HdU9n56zhBEIUXFdTprwfuDYXAE.png?width=1600&height=900",
     summary: "Framer Agent가 시각 변경 요청에 Properties 패널과 같은 간격·색·폰트·그림자·트랜지션 컨트롤을 채팅 안에 표시하고, 여러 레이어를 동시에 조정하는 맞춤 컨트롤도 만들 수 있게 됐습니다.", impact: "웹 UI 탐색은 에이전트에 방향을 요청한 뒤 수치 컨트롤로 토큰 후보를 미세 조정하고, 반복 요소에 같은 값을 적용하는 순서로 짧아집니다. 사람은 반응형 구간, 디자인 시스템 변수 연결, 대비·포커스, 모션 감소 설정과 전체 페이지 일관성을 캔버스와 실제 미리보기에서 검수해야 합니다.", tags: ["#Framer", "#AI에이전트", "#디자인컨트롤", "#웹디자인"]
