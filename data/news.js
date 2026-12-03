@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Framer Agent-Friendly Comments — 피드백을 에이전트가 브랜치에 바로 적용", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-12-02", collectedAt: "2026-12-04",
+    url: "https://www.framer.com/updates/agent-friendly-comments", thumbnail: "https://framerusercontent.com/images/Jn1HjTZuwcxV7cUxpDg1HGsmZw.jpg?width=1600&height=900",
+    summary: "Framer가 댓글의 ‘Apply with agent’를 눌러 피드백을 Agent가 캔버스에 직접 반영하는 기능을 공개했습니다. 이미지 첨부, 브랜치별 댓글 필터, 실시간 동기화와 브랜치 병합 시 댓글 이동을 지원하며 같은 댓글을 Automations·Slack Agent·MCP 클라이언트에서도 사용할 수 있습니다.", impact: "웹 UI 검수는 브랜치에 화면 캡처와 수정 의도를 댓글로 기록→Agent로 적용→미리보기에서 비교→승인 후 병합 순으로 연결할 수 있습니다. 사람은 댓글 해석이 원래 의도와 맞는지, 컴포넌트·토큰과 반응형 구간을 보존했는지, 접근성·모션·콘텐츠가 다른 화면에 회귀를 만들지 않았는지 실제 캔버스와 브랜치 미리보기에서 확인해야 합니다.", tags: ["#Framer", "#AIAgent", "#디자인리뷰", "#브랜치워크플로"]
+  },
+  {
+    kind: "실무 사례", title: "Figma 디자인 시스템 드리프트 방지 — 에이전트가 토큰·컴포넌트 연결을 보존하게 하는 법", category: "AI 디자인 뉴스", source: "Figma", publishedAt: "2026-12-03", collectedAt: "2026-12-04",
+    url: "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma가 생성 코드가 겉보기에는 같아도 변수 바인딩·공용 컴포넌트·제품 정책을 잃는 디자인 시스템 드리프트를 막는 절차를 공개했습니다. 토큰·컴포넌트·조합 규칙·제품 정책·엔지니어링 관례를 문서화하고 MCP·Code Connect·Guidelines로 전달한 뒤 작은 컴포넌트부터 양쪽 결과를 대조합니다.", impact: "디자인 시스템 적용은 원본의 모든 상태·베리언트 토큰 바인딩 감사→기존 코드 컴포넌트와 Guidelines·Code Connect 제공→작은 예제 생성→Figma 인스턴스와 코드 import·토큰 참조 대조→lint·타입·테스트로 반복 검사 순서가 적합합니다. 사람은 시각적 유사성만 보지 말고 중첩 인스턴스, 지원 상태, 키보드 상호작용, 접근성, 버전·통합 정책과 예외 판단을 승인해야 합니다.", tags: ["#FigmaMCP", "#CodeConnect", "#디자인시스템", "#에이전트검수"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Figma 멀티플레이어 에이전트 보안 — 사용자별 샌드박스·파일 범위·송신 제한", category: "UI·UX 뉴스", source: "Figma", publishedAt: "2026-12-02", collectedAt: "2026-12-04",
+    url: "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma가 Make와 Figma Agent의 공유 파일에서 사용자마다 별도 샌드박스를 두고, 프롬프트마다 짧게 유효한 파일 범위 토큰을 발급하며, MCP·모델·백엔드 권한과 외부 송신을 신뢰 영역에서 제한하는 구조를 공개했습니다. 암호화해 샌드박스에 묶은 토큰 도입 뒤 복사 토큰 악용이 중단됐다고 설명합니다.", impact: "AI 디자인 운영은 파일·브랜치별 권한 정의→사용자별 MCP 연결과 최소 도구 허용→외부 인터넷·송신 대상 제한→실행 로그·변경 주체 확인 순으로 설계할 근거가 생겼습니다. 디자인·보안 책임자는 커넥터 OAuth 범위, 공유 파일의 비신뢰 콘텐츠, 외부 업로드, 크레딧·변경 귀속, 관리자 allowlist와 비상 차단을 사람이 승인하고 정기 감사해야 합니다.", tags: ["#FigmaAgent", "#MCP보안", "#권한설계", "#AI거버넌스"]
+  },
+  {
     kind: "새 기능", title: "Webflow MCP 2.3 — 공유 라이브러리·캠페인·성능 결과를 에이전트에서", category: "AI 디자인 뉴스", source: "Webflow", publishedAt: "2026-12-02", collectedAt: "2026-12-03",
     url: "https://webflow.com/updates/mcp-libraries-app-cards", thumbnail: "https://cdn.prod.website-files.com/687e8d1b96312cc631cafec7/6b0ecf43d31766b34e605f05_MCP%202.3.png",
     summary: "Webflow MCP가 공유 라이브러리 사용, 컴포넌트 링크·컬렉션 필터·정렬 속성 설정, 슬롯 내부 요소 읽기, 사이트 성능 감사, 캠페인 생성·개인화·결과 확인을 지원합니다. CMS 표·Analyze 차트·에셋 갤러리·페이지 카드는 Claude·Grok Build·ChatGPT의 사이드 패널과 전체 화면에 표시할 수 있습니다.", impact: "웹 제작은 공유 라이브러리와 컴포넌트 규칙 확인→에이전트로 페이지·캠페인 초안 생성→성능 감사와 결과 카드 확인→Webflow 캔버스에서 승인 순으로 연결할 수 있습니다. 사람은 컴포넌트 속성·슬롯 제약, 반응형 레이아웃, 타깃 조건, 접근성, 분석 지표와 게시 범위를 검수해야 합니다.", tags: ["#WebflowMCP", "#공유라이브러리", "#웹디자인", "#캠페인운영"]
