@@ -1,6 +1,16 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma Design in ChatGPT — 대화 옆에서 팀과 편집하는 라이브 캔버스", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-03", collectedAt: "2026-12-05",
+    url: "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT", thumbnail: "https://help.figma.com/hc/article_attachments/45493151971351",
+    summary: "Figma가 ChatGPT 안에서 기존 Design 파일을 라이브 캔버스로 열고 팀원의 실시간 편집을 보면서 텍스트·도형·레이아웃을 직접 수정할 수 있게 했습니다. 선택한 요소를 ChatGPT 맥락으로 전달하고 대화로 프레임·컴포넌트·베리언트·변수·Auto Layout을 만들거나 고칠 수 있습니다.", impact: "UI·UX 반복은 파일 링크로 캔버스 열기→수정 대상 선택→ChatGPT에 의도와 보존 조건 전달→팀 공동 편집→Figma 브라우저·데스크톱에서 권한과 최종 결과 확인 순으로 운영할 수 있습니다. 사람은 에이전트가 바꾼 컴포넌트 연결·변수·반응형·접근성·공유 권한을 검수하고, 코드 레이어 편집기와 파일 접근 설정은 여전히 Figma 앱에서 처리해야 합니다.", tags: ["#Figma", "#ChatGPT", "#라이브캔버스", "#협업디자인"]
+  },
+  {
+    kind: "새 기능", title: "Canva Craft 이미지 참조 — 최대 12개 자산을 계획·합성하고 Magic Layers로 편집", category: "AI 디자인 뉴스", source: "Canva", publishedAt: "2026-12-03", collectedAt: "2026-12-05",
+    url: "https://www.canva.com/newsroom/news/canva-craft-image-references/", thumbnail: "https://content-management-files.canva.com/04f5d5a8-c2b3-4339-97dc-334cb37571c2/BRCA26058BlogStatic1920x1080-01.png",
+    summary: "Canva Craft가 제품 사진·인물·스케치·컬러 팔레트 등 최대 12개 참조 이미지를 한 프롬프트에 받습니다. 각 이미지의 제품·로고·텍스트·배경을 분해해 유지·수정·삭제 여부와 배치를 먼저 계획한 뒤 합성하며, 결과는 Magic Layers로 편집 가능한 요소로 전환할 수 있습니다.", impact: "브랜드 콘텐츠 제작은 승인된 제품·로고·스타일 참조 수집→레이아웃·카피 역할 지정→Craft 합성→Magic Layers 분리→채널별 편집 순서가 적합합니다. 사람은 원본별 사용 권리, 제품 형태·라벨·로고의 정확성, 참조 간 우선순위, 타이포 가독성·브랜드 일관성을 확인하고 API 자동화에서도 최종 산출물을 승인해야 합니다.", tags: ["#CanvaCraft", "#참조이미지", "#MagicLayers", "#브랜드콘텐츠"]
+  },
+  {
     kind: "새 기능", title: "Framer Agent-Friendly Comments — 피드백을 에이전트가 브랜치에 바로 적용", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-12-02", collectedAt: "2026-12-04",
     url: "https://www.framer.com/updates/agent-friendly-comments", thumbnail: "https://framerusercontent.com/images/Jn1HjTZuwcxV7cUxpDg1HGsmZw.jpg?width=1600&height=900",
     summary: "Framer가 댓글의 ‘Apply with agent’를 눌러 피드백을 Agent가 캔버스에 직접 반영하는 기능을 공개했습니다. 이미지 첨부, 브랜치별 댓글 필터, 실시간 동기화와 브랜치 병합 시 댓글 이동을 지원하며 같은 댓글을 Automations·Slack Agent·MCP 클라이언트에서도 사용할 수 있습니다.", impact: "웹 UI 검수는 브랜치에 화면 캡처와 수정 의도를 댓글로 기록→Agent로 적용→미리보기에서 비교→승인 후 병합 순으로 연결할 수 있습니다. 사람은 댓글 해석이 원래 의도와 맞는지, 컴포넌트·토큰과 반응형 구간을 보존했는지, 접근성·모션·콘텐츠가 다른 화면에 회귀를 만들지 않았는지 실제 캔버스와 브랜치 미리보기에서 확인해야 합니다.", tags: ["#Framer", "#AIAgent", "#디자인리뷰", "#브랜치워크플로"]
