@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma Agent 영상 참조 — MP4를 UI 수정과 Motion 맥락으로", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-04", collectedAt: "2026-12-06",
+    url: "https://www.figma.com/release-notes/?title=attach-videos-to-the-figma-agent", thumbnail: "https://help.figma.com/hc/article_attachments/44029810967447",
+    summary: "Figma가 Design의 Agent 채팅에 최대 50MB MP4를 첨부해 화면을 새로 만들거나 수정하고 Figma Motion의 움직임 참고 자료로 사용할 수 있게 했습니다. 현재 오디오는 지원하지 않으며 원본 영상 편집·캔버스 배치·캔버스 위 영상 인식은 불가능해 채팅에 직접 첨부해야 합니다.", impact: "UI·UX와 모션 작업은 사용자 흐름·전환 영상 첨부→수정할 프레임·컴포넌트 선택→보존할 토큰·상태·타이밍 명시→Agent 결과와 원본 영상을 나란히 검수하는 순서가 적합합니다. 사람은 영상 속 의도가 정적 화면과 Motion 값으로 정확히 번역됐는지, 디자인 시스템·반응형·접근성·reduced motion을 지켰는지 확인하고 오디오·편집·권리 검토는 별도 도구와 절차로 처리해야 합니다.", tags: ["#FigmaAgent", "#영상참조", "#모션디자인", "#UI워크플로"]
+  },
+  {
     kind: "새 기능", title: "Figma Design in ChatGPT — 대화 옆에서 팀과 편집하는 라이브 캔버스", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-03", collectedAt: "2026-12-05",
     url: "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT", thumbnail: "https://help.figma.com/hc/article_attachments/45493151971351",
     summary: "Figma가 ChatGPT 안에서 기존 Design 파일을 라이브 캔버스로 열고 팀원의 실시간 편집을 보면서 텍스트·도형·레이아웃을 직접 수정할 수 있게 했습니다. 선택한 요소를 ChatGPT 맥락으로 전달하고 대화로 프레임·컴포넌트·베리언트·변수·Auto Layout을 만들거나 고칠 수 있습니다.", impact: "UI·UX 반복은 파일 링크로 캔버스 열기→수정 대상 선택→ChatGPT에 의도와 보존 조건 전달→팀 공동 편집→Figma 브라우저·데스크톱에서 권한과 최종 결과 확인 순으로 운영할 수 있습니다. 사람은 에이전트가 바꾼 컴포넌트 연결·변수·반응형·접근성·공유 권한을 검수하고, 코드 레이어 편집기와 파일 접근 설정은 여전히 Figma 앱에서 처리해야 합니다.", tags: ["#Figma", "#ChatGPT", "#라이브캔버스", "#협업디자인"]
