@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Claude Code 2.1.337 — Git 저장소 플러그인 설치와 스킬 백그라운드 실행", category: "AI 디자인 뉴스", source: "Anthropic GitHub", publishedAt: "2026-12-04", collectedAt: "2026-12-07",
+    url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.337", thumbnail: "https://opengraph.githubassets.com/87cd073b77aa139aeeecd3fe6e183b208f05bd5e5960ba125470011076e9f9bb/anthropics/claude-code/releases/tag/v2.1.337",
+    summary: "Anthropic이 Claude Code 2.1.337에 `/plugin install <git address>`를 추가해 Git URL이나 owner/repo에서 플러그인을 즉시 설치할 수 있게 했습니다. Desktop·cloud·Remote Control에서는 실행 중인 스킬을 백그라운드로 보낼 수 있고, 플러그인은 열린 세션에서도 재시작 없이 로드되며 MCP 서버 훅은 내장 서버 여부를 식별할 수 있습니다.", impact: "디자인 자동화는 공식·검증된 저장소와 라이선스·최근 유지보수 확인→플러그인 설치→frontend-design→critique→design-system audit→accessibility→handoff 순으로 스킬을 실행하고, 긴 감사·내보내기 작업만 백그라운드로 분리하는 흐름이 적합합니다. 사람은 설치 전 훅·셸 명령·MCP 권한과 입력 데이터 범위를 검토하고, 각 단계의 시각 품질·토큰 연결·접근성·개발 사양을 승인해야 하며 서드파티 제공자에서는 백그라운드 실행을 쓸 수 없습니다.", tags: ["#ClaudeCode", "#플러그인", "#AgentSkills", "#디자인워크플로"]
+  },
+  {
+    kind: "새 기능", title: "Runway Dev Kling 4.0 — 네이티브 4K·10비트 HDR 영상 생성", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-01", collectedAt: "2026-12-07",
+    url: "https://docs.dev.runwayml.com/changelog/", thumbnail: "https://runway-static-assets.s3.amazonaws.com/devportal/og-image-v3.jpg",
+    summary: "Runway Dev가 Kling 4.0에 네이티브 4K와 10비트 HDR 출력을 추가했습니다. 4K는 가로·세로·정사각·울트라와이드 픽셀 비율 또는 `auto_4k`를 지원하고, HDR은 1080p와 4K에서 `hdr: true`로 사용할 수 있으며 텍스트·이미지·비디오 기반 생성 API에 적용됩니다.", impact: "브랜드·캠페인 영상은 1080p 저비용 초안으로 구도·동작 승인→최종 비율 고정→필요한 장면만 4K/HDR 생성→HDR 지원 모니터에서 하이라이트·피부톤·브랜드 컬러 검수→SDR 변환본과 플랫폼별 압축본 확인 순서가 적합합니다. 사람은 입력 영상 권리, 참조 일관성, 프레임 오류, 10비트 색 관리와 초당 크레딧 증가를 승인해야 합니다.", tags: ["#RunwayDev", "#Kling4", "#4K영상", "#HDR"]
+  },
+  {
+    kind: "실무 사례", title: "Netomi ADX — 고객 신호에 따라 브랜드 UI를 실시간 조정하는 경험 스튜디오", category: "UI·UX 뉴스", source: "OpenAI", publishedAt: "2026-11-30", collectedAt: "2026-12-07",
+    url: "https://openai.com/business/customer-stories/netomi-2026/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+    summary: "Netomi가 OpenAI 모델을 사용해 고객 데이터·세션 행동·재고 같은 신호를 읽고 콘텐츠·상품·레이아웃을 브랜드 정책 안에서 함께 조정하는 Agentic Digital Experience Studio를 구축했습니다. Cortex에서 자연어로 성능과 변경안을 탐색하고, Experience Simulator가 서로 다른 이력·목표의 합성 고객을 대상으로 배포 전 경험 변화를 비교합니다.", impact: "적응형 UI는 승인된 자산·정책·금지 조건을 그래프로 정리→Cortex에서 변경안 생성→Experience Simulator로 세그먼트별 비교→디자이너의 정보 위계·카피·접근성 검수→제한된 실험과 관측 순서로 운영하는 것이 적합합니다. 사람은 개인화가 고객 의도와 브랜드 목소리를 왜곡하지 않는지, 민감 신호·설명 가능성·대조군·되돌리기 조건을 승인하고 실시간 생성 UI는 사전 검수 없는 범위를 좁혀야 합니다.", tags: ["#Netomi", "#적응형UI", "#개인화", "#UX거버넌스"]
+  },
+  {
     kind: "새 기능", title: "Figma Agent 영상 참조 — MP4를 UI 수정과 Motion 맥락으로", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-04", collectedAt: "2026-12-06",
     url: "https://www.figma.com/release-notes/?title=attach-videos-to-the-figma-agent", thumbnail: "https://help.figma.com/hc/article_attachments/44029810967447",
     summary: "Figma가 Design의 Agent 채팅에 최대 50MB MP4를 첨부해 화면을 새로 만들거나 수정하고 Figma Motion의 움직임 참고 자료로 사용할 수 있게 했습니다. 현재 오디오는 지원하지 않으며 원본 영상 편집·캔버스 배치·캔버스 위 영상 인식은 불가능해 채팅에 직접 첨부해야 합니다.", impact: "UI·UX와 모션 작업은 사용자 흐름·전환 영상 첨부→수정할 프레임·컴포넌트 선택→보존할 토큰·상태·타이밍 명시→Agent 결과와 원본 영상을 나란히 검수하는 순서가 적합합니다. 사람은 영상 속 의도가 정적 화면과 Motion 값으로 정확히 번역됐는지, 디자인 시스템·반응형·접근성·reduced motion을 지켰는지 확인하고 오디오·편집·권리 검토는 별도 도구와 절차로 처리해야 합니다.", tags: ["#FigmaAgent", "#영상참조", "#모션디자인", "#UI워크플로"]
