@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "실무 사례", title: "GPJ — 3D 공간 설계와 Runway를 결합해 이벤트 콘셉트 반복을 25~30% 단축", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-07", collectedAt: "2026-12-08",
+    url: "https://runway.com/news/customers/gpj", thumbnail: "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png",
+    summary: "글로벌 경험 마케팅사 GPJ가 건축·스케일·비례를 기존 3D 도구로 먼저 고정한 뒤 Runway로 조명·분위기·재질·관람객 움직임을 탐색하고 콘셉트 필름으로 확장하는 하이브리드 제작 과정을 공개했습니다. 개념 반복은 25~30% 빨라졌고, 텍스트→이미지→영상 Workflows를 다음 프로젝트에 재사용합니다.", impact: "공간·브랜드 경험은 정확한 3D 블로킹→Runway로 조명·재질·인원·카메라 탐색→콘셉트 필름→클라이언트 조기 리뷰→승인안만 정밀 렌더링 순으로 운영하면 탐색 비용을 줄일 수 있습니다. 사람은 동선·시야선·축척·소재 구현성, 브랜드 톤, 군중 행동과 최종 제작 가능성을 검수하고, 재사용 Workflow도 프로젝트별 권리·안전·현장 조건에 맞게 다시 승인해야 합니다.", tags: ["#Runway", "#프리비주얼", "#공간디자인", "#경험디자인"]
+  },
+  {
     kind: "새 기능", title: "Claude Code 2.1.337 — Git 저장소 플러그인 설치와 스킬 백그라운드 실행", category: "AI 디자인 뉴스", source: "Anthropic GitHub", publishedAt: "2026-12-04", collectedAt: "2026-12-07",
     url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.337", thumbnail: "https://opengraph.githubassets.com/87cd073b77aa139aeeecd3fe6e183b208f05bd5e5960ba125470011076e9f9bb/anthropics/claude-code/releases/tag/v2.1.337",
     summary: "Anthropic이 Claude Code 2.1.337에 `/plugin install <git address>`를 추가해 Git URL이나 owner/repo에서 플러그인을 즉시 설치할 수 있게 했습니다. Desktop·cloud·Remote Control에서는 실행 중인 스킬을 백그라운드로 보낼 수 있고, 플러그인은 열린 세션에서도 재시작 없이 로드되며 MCP 서버 훅은 내장 서버 여부를 식별할 수 있습니다.", impact: "디자인 자동화는 공식·검증된 저장소와 라이선스·최근 유지보수 확인→플러그인 설치→frontend-design→critique→design-system audit→accessibility→handoff 순으로 스킬을 실행하고, 긴 감사·내보내기 작업만 백그라운드로 분리하는 흐름이 적합합니다. 사람은 설치 전 훅·셸 명령·MCP 권한과 입력 데이터 범위를 검토하고, 각 단계의 시각 품질·토큰 연결·접근성·개발 사양을 승인해야 하며 서드파티 제공자에서는 백그라운드 실행을 쓸 수 없습니다.", tags: ["#ClaudeCode", "#플러그인", "#AgentSkills", "#디자인워크플로"]
