@@ -1,6 +1,16 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Framer Carousel Effect — Agent와 캔버스에서 스냅·스와이프·상태를 설계", category: "UI·UX 뉴스", source: "Framer", publishedAt: "2026-12-03", collectedAt: "2026-12-09",
+    url: "https://www.framer.com/updates/carousel-effect", thumbnail: "https://framerusercontent.com/images/9ABuRh7sHozOYXEJP7OHbD0G0.webp?width=2048&height=1150",
+    summary: "Framer가 모든 Stack에 Agent 또는 Effects 메뉴로 적용할 수 있는 Carousel Effect를 공개했습니다. 자동 페이징·스냅·드래그·스와이프를 켜고, 캔버스에서 기본 컨트롤을 추가하거나 절대 배치한 자식 레이어를 맞춤 컨트롤로 바꿀 수 있으며 내장 변수로 활성 상태·페이지 정보·슬라이드 이동을 연결합니다.", impact: "웹 UI는 Stack과 카드 구조 정리→Agent 또는 Effects로 Carousel 적용→내장 변수로 활성·비활성 상태와 페이지 표기 연결→마우스·터치·키보드·반응형 미리보기 검수 순서가 적합합니다. 사람은 포커스 순서와 키보드 조작, 스크린리더 레이블, 스와이프 충돌, 첫·마지막 상태, reduced motion과 각 브레이크포인트의 잘림을 실제 게시 전 확인해야 합니다.", tags: ["#Framer", "#Carousel", "#인터랙션", "#웹UI"]
+  },
+  {
+    kind: "제품 소식", title: "Agent Template Kit — Framer 프로젝트를 감사해 디자인 시스템 스킬로 변환", category: "AI 디자인 뉴스", source: "Framer Marketplace · Victor Studios", publishedAt: "2026-12-07", collectedAt: "2026-12-09",
+    url: "https://www.framer.com/marketplace/plugins/agent-template-kit/", thumbnail: "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/ee998fe0-c3e9-4dca-bd8e-eb173dce9aa6/01a251bb-0138-70bc-956a-dc6793f52a5e.png",
+    summary: "Victor Studios가 Framer Marketplace에 Limited 라이선스로 공개한 커뮤니티 플러그인입니다. 현재 프로젝트의 컬러·텍스트 스타일, 페이지 섹션, 반복 컴포넌트와 Skills를 여섯 항목으로 검사하고 폴더·섹션 이름을 정리하며, 실제 스타일·컴포넌트·페이지를 바탕으로 붙여 넣을 수 있는 `/design-system` 스킬과 Pro용 디자인 시스템 페이지를 생성합니다.", impact: "Framer Agent 작업 전 플러그인 실행→느슨한 스타일·익명 섹션 정리→생성된 `/design-system` 지침 검토→Settings > Skills에 사람이 붙여 넣기→작은 페이지에서 Agent 결과 대조 순서가 적합합니다. 사람은 색·텍스트 토큰의 의미, 컴포넌트 상태·반응형·접근성, 생성된 규칙의 과잉 일반화를 승인해야 합니다. 플러그인은 Skills에 직접 쓸 수 없고 Free·Pro 출력이 다르며, 계정·추적 없이 프로젝트 데이터가 편집기 밖으로 나가지 않는다고 명시합니다.", tags: ["#FramerAgent", "#디자인시스템", "#AgentSkill", "#커뮤니티플러그인"]
+  },
+  {
     kind: "실무 사례", title: "GPJ — 3D 공간 설계와 Runway를 결합해 이벤트 콘셉트 반복을 25~30% 단축", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-07", collectedAt: "2026-12-08",
     url: "https://runway.com/news/customers/gpj", thumbnail: "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-gpj-24c8114a-a109-4d7f-948c-cb5d02c879de.png",
     summary: "글로벌 경험 마케팅사 GPJ가 건축·스케일·비례를 기존 3D 도구로 먼저 고정한 뒤 Runway로 조명·분위기·재질·관람객 움직임을 탐색하고 콘셉트 필름으로 확장하는 하이브리드 제작 과정을 공개했습니다. 개념 반복은 25~30% 빨라졌고, 텍스트→이미지→영상 Workflows를 다음 프로젝트에 재사용합니다.", impact: "공간·브랜드 경험은 정확한 3D 블로킹→Runway로 조명·재질·인원·카메라 탐색→콘셉트 필름→클라이언트 조기 리뷰→승인안만 정밀 렌더링 순으로 운영하면 탐색 비용을 줄일 수 있습니다. 사람은 동선·시야선·축척·소재 구현성, 브랜드 톤, 군중 행동과 최종 제작 가능성을 검수하고, 재사용 Workflow도 프로젝트별 권리·안전·현장 조건에 맞게 다시 승인해야 합니다.", tags: ["#Runway", "#프리비주얼", "#공간디자인", "#경험디자인"]
