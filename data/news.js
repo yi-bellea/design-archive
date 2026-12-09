@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "실무 사례", title: "Figma PM OS — 31개 스킬을 팀이 함께 설치·비평하고 버그 배싱까지 연결", category: "AI 디자인 뉴스", source: "Figma", publishedAt: "2026-12-09", collectedAt: "2026-12-10",
+    url: "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/a9356934cc1ec6efbbc4b737340f7d4143c3e9e2-480x480.png?auto=format&fit=max&h=480&q=75&w=480",
+    summary: "Figma의 제품 매니저들이 담당자·결정·Slack 후속 작업을 찾는 31개 공용 스킬 묶음 PM OS를 운영한 과정을 공개했습니다. 전 PM이 오프사이트에서 같은 도구를 설치해 결과를 비평하고 불필요한 스킬을 줄였으며, FigJam 워크숍 생성과 Codex 테스트 계정의 브라우저 시나리오 실행·결과 보드 기록까지 연결했습니다.", impact: "제품·UX 운영은 반복 누락 업무 선정→공용 지침과 개인 작업공간 분리→작은 스킬 제작→팀 전체 설치·비평→중복·저효율 스킬 제거→테스트 계정으로 출시 전 시나리오 실행 순서가 적합합니다. 사람은 Slack·조직도·리서치 자료의 접근 범위, 담당자·결정 요약의 정확성, 워크숍 템플릿의 진행 구조, 테스트 경로·기대 결과와 에이전트가 FigJam에 남긴 증거를 승인해야 합니다.", tags: ["#Figma", "#AgentSkills", "#제품운영", "#UX검수"]
+  },
+  {
+    kind: "새 기능", title: "Framer Workspace Skills — 브랜드·디자인 시스템 규칙을 모든 프로젝트에 공유", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-12-08", collectedAt: "2026-12-10",
+    url: "https://www.framer.com/updates/workspace-skills", thumbnail: "https://framerusercontent.com/images/3cqbmQL0IDSwhY91aOQegQK4l0.png?height=900&width=1600",
+    summary: "Framer가 한 번 작성한 스킬을 워크스페이스의 모든 프로젝트에서 Agent가 사용하게 하는 Workspace Skills를 공개했습니다. 브랜드 규칙·디자인 시스템·톤 오브 보이스·핸드오프 체크리스트를 항상 적용하거나 필요할 때 호출할 수 있고, 관리자·에디터가 Workspace Settings에서 관리하거나 프로젝트의 Agent에게 생성을 요청할 수 있습니다.", impact: "웹 제작은 승인된 토큰·컴포넌트·카피·핸드오프 규칙 정리→워크스페이스 스킬 작성→작은 프로젝트에서 항상 적용·수동 호출 비교→관리자 승인→전체 배포 순서가 적합합니다. 사람은 규칙 충돌과 우선순위, 컴포넌트 상태·반응형·접근성, 브랜드 예외, Agent가 만든 스킬의 과잉 일반화와 변경 이력을 프로젝트별 실제 화면에서 검수해야 합니다.", tags: ["#FramerAgent", "#WorkspaceSkills", "#디자인시스템", "#브랜드거버넌스"]
+  },
+  {
+    kind: "제품 소식", title: "Canva Cora — 브리프에서 편집 가능한 캠페인 전체를 만드는 크리에이티브 에이전트", category: "AI 디자인 뉴스", source: "Canva", publishedAt: "2026-12-08", collectedAt: "2026-12-10",
+    url: "https://www.canva.com/newsroom/news/cora-ai-creative-partner/", thumbnail: "https://content-management-files.canva.com/1650b31e-33c1-447c-bacd-ce15a0b3565f/Newsroom_Article_Banner_2880x880_2.png",
+    summary: "Canva가 단일 대화에서 캠페인 전략·프레젠테이션·소셜 포스트·웹사이트·영상 등 여러 형식을 계획하고 편집 가능한 결과로 만드는 AI 크리에이티브 파트너 Cora를 공개했습니다. Brand Kit와 Slack·Gmail·Zoom 맥락을 연결하고, 제작 중 사람에게 확인을 요청하며, 백그라운드 작업과 Standard·Premium·Ultra 추론 단계를 지원합니다.", impact: "브랜드 캠페인은 목표·채널·승인 자산이 담긴 브리프→연결 데이터와 Brand Kit 범위 확인→Cora의 계획·중간 질문 승인→형식별 편집→채널별 내보내기 검수 순서가 적합합니다. 사람은 연결 앱의 최소 권한, 출처·사용 권리, 전략과 메시지 위계, 로고·제품·카피 정확성, 접근성, 형식 간 브랜드 일관성과 추론 단계별 비용을 최종 승인해야 합니다.", tags: ["#Canva", "#Cora", "#크리에이티브에이전트", "#브랜드캠페인"]
+  },
+  {
     kind: "새 기능", title: "Framer Carousel Effect — Agent와 캔버스에서 스냅·스와이프·상태를 설계", category: "UI·UX 뉴스", source: "Framer", publishedAt: "2026-12-03", collectedAt: "2026-12-09",
     url: "https://www.framer.com/updates/carousel-effect", thumbnail: "https://framerusercontent.com/images/9ABuRh7sHozOYXEJP7OHbD0G0.webp?width=2048&height=1150",
     summary: "Framer가 모든 Stack에 Agent 또는 Effects 메뉴로 적용할 수 있는 Carousel Effect를 공개했습니다. 자동 페이징·스냅·드래그·스와이프를 켜고, 캔버스에서 기본 컨트롤을 추가하거나 절대 배치한 자식 레이어를 맞춤 컨트롤로 바꿀 수 있으며 내장 변수로 활성 상태·페이지 정보·슬라이드 이동을 연결합니다.", impact: "웹 UI는 Stack과 카드 구조 정리→Agent 또는 Effects로 Carousel 적용→내장 변수로 활성·비활성 상태와 페이지 표기 연결→마우스·터치·키보드·반응형 미리보기 검수 순서가 적합합니다. 사람은 포커스 순서와 키보드 조작, 스크린리더 레이블, 스와이프 충돌, 첫·마지막 상태, reduced motion과 각 브레이크포인트의 잘림을 실제 게시 전 확인해야 합니다.", tags: ["#Framer", "#Carousel", "#인터랙션", "#웹UI"]
