@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "리서치·업계 동향", title: "Figma AI 도입 리더십 — 속도보다 고객 결과·검증 습관을 운영 기준으로", category: "AI 디자인 뉴스", source: "Figma", publishedAt: "2026-12-09", collectedAt: "2026-12-11",
+    url: "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/f44ff3cd9eb138fc9a01612c5043ea26473ec1fc-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma의 AI Model Design 책임자와 Insights 책임자가 AI 도입률이나 산출 속도를 목표로 삼기보다 고객 중심 발견·반복 출시·디자인 시스템을 통해 더 빠르게 틀림을 줄이는 조직 운영 원칙을 공개했습니다. AI는 화면을 대신 완성하는 도구뿐 아니라 디자인의 누락 질문과 품질 기준을 드러내는 비평 도구로 제안됩니다.", impact: "UI·UX 팀은 사용자 문제와 성공 지표 정의→Agent에 반례·누락 질문 요청→작은 프로토타입 제작→고객 관찰과 디자인 시스템 대조→제한된 출시·학습 순서로 운영하는 편이 적합합니다. 사람은 AI가 필요한 문제인지 먼저 판단하고, 정보 가독성·전체 여정·접근성·브랜드·KPI가 실제 사용자 가치와 연결되는지 승인해야 하며 속도나 사용량을 개인 평가 지표로 삼지 않아야 합니다.", tags: ["#Figma", "#AI도입", "#디자인리더십", "#고객중심검증"]
+  },
+  {
     kind: "실무 사례", title: "Figma PM OS — 31개 스킬을 팀이 함께 설치·비평하고 버그 배싱까지 연결", category: "AI 디자인 뉴스", source: "Figma", publishedAt: "2026-12-09", collectedAt: "2026-12-10",
     url: "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/a9356934cc1ec6efbbc4b737340f7d4143c3e9e2-480x480.png?auto=format&fit=max&h=480&q=75&w=480",
     summary: "Figma의 제품 매니저들이 담당자·결정·Slack 후속 작업을 찾는 31개 공용 스킬 묶음 PM OS를 운영한 과정을 공개했습니다. 전 PM이 오프사이트에서 같은 도구를 설치해 결과를 비평하고 불필요한 스킬을 줄였으며, FigJam 워크숍 생성과 Codex 테스트 계정의 브라우저 시나리오 실행·결과 보드 기록까지 연결했습니다.", impact: "제품·UX 운영은 반복 누락 업무 선정→공용 지침과 개인 작업공간 분리→작은 스킬 제작→팀 전체 설치·비평→중복·저효율 스킬 제거→테스트 계정으로 출시 전 시나리오 실행 순서가 적합합니다. 사람은 Slack·조직도·리서치 자료의 접근 범위, 담당자·결정 요약의 정확성, 워크숍 템플릿의 진행 구조, 테스트 경로·기대 결과와 에이전트가 FigJam에 남긴 증거를 승인해야 합니다.", tags: ["#Figma", "#AgentSkills", "#제품운영", "#UX검수"]
