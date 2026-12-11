@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma 프로토타입 에이전트 — 프레임 연결·인터랙티브 컴포넌트·모션 변수까지", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-10", collectedAt: "2026-12-12",
+    url: "https://help.figma.com/hc/en-us/articles/24004778051479-Prototype-with-the-Figma-agent", thumbnail: "https://i.vimeocdn.com/video/2236051693-33ff6b630bbef9f5c92f0f821d6f975ab94ee4c7eea188847638d6482a7f4b44-d_1280x720?region=us",
+    summary: "Figma가 Design의 에이전트로 선택한 프레임 사이 프로토타입 연결을 만들고 기존 인터랙션을 수정하며, 클릭 상태를 가진 인터랙티브 컴포넌트 세트와 팀의 easing·timing 변수를 적용하는 기능을 공개했습니다. 같은 릴리스에서 Figma MCP를 통한 외부 에이전트의 프로토타입 생성·읽기·편집도 지원합니다.", impact: "UI·UX 프로토타이핑은 핵심 사용자 흐름과 대상 프레임 지정→에이전트 연결 생성→Prototype 탭에서 트리거·목적지·뒤로 가기 검토→반복 상태를 인터랙티브 컴포넌트로 정리→팀 모션 변수 적용→Preview에서 키보드·터치·reduced motion 검수 순서가 적합합니다. 사람은 상태 누락, 순환·막힌 경로, 포커스 이동, 타이밍과 실제 코드의 상호작용 일치를 승인해야 합니다.", tags: ["#FigmaAgent", "#프로토타이핑", "#FigmaMCP", "#모션변수"]
+  },
+  {
+    kind: "제품 소식", title: "Adobe 커넥터 확장 — Muse·Copilot·Claude에서 대화와 직접 편집을 연결", category: "AI 디자인 뉴스", source: "Adobe", publishedAt: "2026-12-10", collectedAt: "2026-12-12",
+    url: "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors", thumbnail: "https://blog.adobe.com/en/publish/2026/12/10/media_1c2f1d761c6ab6535b36e0642141b2c7e092854eb.jpg?width=1200&format=pjpg&optimize=medium",
+    summary: "Adobe가 미국의 Meta Muse에 Express·Photoshop·Lightroom·Acrobat 도구를 제공하고, Microsoft Copilot Cowork에는 Creative Cloud·Acrobat 전반의 통합 커넥터를, Claude 웹·데스크톱에는 채팅 옆 인터랙티브 이미지 편집기를 추가했습니다. Claude 편집기에서는 채도·대비·조명·톤과 Pixelate·Halftone 효과를 직접 조절할 수 있습니다.", impact: "브랜드 콘텐츠는 연결 앱의 프로젝트 맥락·원본 자산 확인→대화로 초안·일괄 수정 요청→인터랙티브 편집기에서 선택 영역과 수치 미세 조정→Express·Firefly 등 원본 도구로 넘겨 최종 검수 순서가 적합합니다. 사람은 커넥터 최소 권한, 제품 사진·로고·카피 정확성, 레이어·편집 가능성, 채널별 비율·접근성, Muse의 외부 공유 전 승인과 Copilot 관리자 활성화를 확인해야 합니다.", tags: ["#Adobe", "#Claude", "#MicrosoftCopilot", "#인터랙티브편집"]
+  },
+  {
+    kind: "실무 사례", title: "TSU LANGE YOR — 정원 무드보드에서 향수 캠페인·소셜 론칭까지 Canva로", category: "디자인 일반", source: "Canva", publishedAt: "2026-12-10", collectedAt: "2026-12-12",
+    url: "https://www.canva.com/newsroom/news/made-with-canva-troye-sivan/", thumbnail: "https://i.ytimg.com/vi/WJ6eg1FASJM/maxresdefault.jpg",
+    summary: "Troye Sivan과 TSU LANGE YOR 팀이 집 정원에서 얻은 사진·책·종이 질감 레퍼런스를 Canva 화이트보드에 모으고, 토마토·오렌지·무화과 향을 표현하는 과일 스티커 라벨을 설계한 뒤 제품 사진과 영상을 한곳에서 검토해 소셜 캠페인으로 출시한 과정을 공개했습니다.", impact: "브랜드 캠페인은 물성 레퍼런스 수집→제약 없는 화이트보드 무드보드→제품 속성을 시각 기호로 번역→라벨·사진·영상의 전체 캠페인 보드 조립→원격 코멘트·마지막 승인→채널별 소셜 산출물 제작 순서로 운영할 수 있습니다. 사람은 무드보드 출처·사용 권리, 패키지 실물의 색·크기·가독성, 향별 구분, 제품 사진과 카피의 브랜드 일관성, 채널별 크롭과 최종 게시를 검수해야 합니다.", tags: ["#Canva", "#브랜드캠페인", "#무드보드", "#콘텐츠워크플로"]
+  },
+  {
     kind: "리서치·업계 동향", title: "Figma AI 도입 리더십 — 속도보다 고객 결과·검증 습관을 운영 기준으로", category: "AI 디자인 뉴스", source: "Figma", publishedAt: "2026-12-09", collectedAt: "2026-12-11",
     url: "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/f44ff3cd9eb138fc9a01612c5043ea26473ec1fc-3264x1836.png?w=1200&q=70&fit=max&auto=format",
     summary: "Figma의 AI Model Design 책임자와 Insights 책임자가 AI 도입률이나 산출 속도를 목표로 삼기보다 고객 중심 발견·반복 출시·디자인 시스템을 통해 더 빠르게 틀림을 줄이는 조직 운영 원칙을 공개했습니다. AI는 화면을 대신 완성하는 도구뿐 아니라 디자인의 누락 질문과 품질 기준을 드러내는 비평 도구로 제안됩니다.", impact: "UI·UX 팀은 사용자 문제와 성공 지표 정의→Agent에 반례·누락 질문 요청→작은 프로토타입 제작→고객 관찰과 디자인 시스템 대조→제한된 출시·학습 순서로 운영하는 편이 적합합니다. 사람은 AI가 필요한 문제인지 먼저 판단하고, 정보 가독성·전체 여정·접근성·브랜드·KPI가 실제 사용자 가치와 연결되는지 승인해야 하며 속도나 사용량을 개인 평가 지표로 삼지 않아야 합니다.", tags: ["#Figma", "#AI도입", "#디자인리더십", "#고객중심검증"]
