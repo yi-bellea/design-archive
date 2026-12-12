@@ -1,6 +1,16 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "제품 소식", title: "Midjourney V9 — Thinking·4K 업스케일·단방향 타일을 추가한 주요 버전", category: "AI 디자인 뉴스", source: "Midjourney", publishedAt: "2026-12-09", collectedAt: "2026-12-13",
+    url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", thumbnail: "https://docs.midjourney.com/hc/article_attachments/51040046389645",
+    summary: "Midjourney가 V9을 기본 버전으로 공개했습니다. 더 긴 프롬프트와 텍스트 렌더링·세부 표현을 개선하고, `--thinking` 모드, SD·HD 결과를 4096px로 확대하는 4K 업스케일러, 가로나 세로 한 방향만 반복하는 `--tile x`·`--tile y`를 추가했습니다. V9 이미지 편집은 업데이트된 V8.2 Edit Model을 사용합니다.", impact: "AI 이미지 작업은 레이아웃·브랜드 제약이 담긴 긴 프롬프트→기본 V9 탐색→복잡한 컷만 Thinking 비교→V8.2 Edit Model로 인물·상품 일관성 수정→승인본만 4K 업스케일 순서가 적합합니다. 사람은 타이포그래피 오탈자, 얼굴·손·소품 변형, 브랜드 색·패턴 연결, 레퍼런스 권리와 업스케일 결과를 원본 크기에서 검수해야 합니다.", tags: ["#MidjourneyV9", "#ThinkingMode", "#4K업스케일", "#AI이미지"]
+  },
+  {
+    kind: "새 기능", title: "Nano Banana 3 — 객체 단위 편집·레이어·SVG로 이미지를 제작 파일처럼", category: "AI 디자인 뉴스", source: "Google", publishedAt: "2026-12-08", collectedAt: "2026-12-13",
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", thumbnail: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-brand.width-200.format-webp.webp",
+    summary: "Google이 Nano Banana 3에 탭·낙서·프롬프트로 특정 객체만 고르는 정밀 편집, 평면 이미지의 배경·객체·텍스트 레이어 분리, HEX 색·서체 지정, 투명 배경과 편집 가능한 SVG 출력을 추가했습니다. 1K·2K 생성 후 4K·8K 확대, 다중 편집·인물·상품 일관성, 텍스트 렌더링을 개선하고 Gemini·Flow·API 등에 순차 배포했습니다.", impact: "브랜드·콘텐츠 제작은 승인된 상품·로고·서체·색 레퍼런스→복수 안 생성→객체 선택·레이어 분리→HEX·카피·투명도 수정→SVG·고해상도 내보내기 순으로 운영할 수 있습니다. 사람은 상품 형태·로고·문구, 편집하지 않은 영역의 보존, 레이어·벡터 구조, 접근성·출력 크기, 레퍼런스 권리와 SynthID·C2PA 출처를 최종 승인해야 합니다.", tags: ["#NanoBanana3", "#레이어편집", "#SVG", "#브랜드자산"]
+  },
+  {
     kind: "새 기능", title: "Figma 프로토타입 에이전트 — 프레임 연결·인터랙티브 컴포넌트·모션 변수까지", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-10", collectedAt: "2026-12-12",
     url: "https://help.figma.com/hc/en-us/articles/24004778051479-Prototype-with-the-Figma-agent", thumbnail: "https://i.vimeocdn.com/video/2236051693-33ff6b630bbef9f5c92f0f821d6f975ab94ee4c7eea188847638d6482a7f4b44-d_1280x720?region=us",
     summary: "Figma가 Design의 에이전트로 선택한 프레임 사이 프로토타입 연결을 만들고 기존 인터랙션을 수정하며, 클릭 상태를 가진 인터랙티브 컴포넌트 세트와 팀의 easing·timing 변수를 적용하는 기능을 공개했습니다. 같은 릴리스에서 Figma MCP를 통한 외부 에이전트의 프로토타입 생성·읽기·편집도 지원합니다.", impact: "UI·UX 프로토타이핑은 핵심 사용자 흐름과 대상 프레임 지정→에이전트 연결 생성→Prototype 탭에서 트리거·목적지·뒤로 가기 검토→반복 상태를 인터랙티브 컴포넌트로 정리→팀 모션 변수 적용→Preview에서 키보드·터치·reduced motion 검수 순서가 적합합니다. 사람은 상태 누락, 순환·막힌 경로, 포커스 이동, 타이밍과 실제 코드의 상호작용 일치를 승인해야 합니다.", tags: ["#FigmaAgent", "#프로토타이핑", "#FigmaMCP", "#모션변수"]
