@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "제품 소식", title: "GPT-6.3 Astra — 시각 디자인·영상 이해·24시간 Persistent Mode를 결합한 플래그십 모델", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-11", collectedAt: "2026-12-14",
+    url: "https://openai.com/index/introducing-gpt-6-3-astra/", thumbnail: "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/aa1b62eb-52d1-49a4-b9d2-b2fff24cc72c.586f05b4.jpg",
+    summary: "OpenAI가 코딩·시각 디자인·전문 업무용 GPT-6.3 Astra를 ChatGPT, Codex, API에 공개했습니다. 855개 웹사이트 프롬프트 비교에서 평가자는 GPT-6.2 Astra 대비 약 5회 중 4회 6.3 결과를 선호했고, 오디오·비디오 이해와 최대 24시간 도구 사용·재검증을 지원하는 Persistent Mode를 추가했습니다.", impact: "UI·UX와 콘텐츠 제작은 기존 디자인 시스템·반응형·모션 규칙 제공→스케치·스토리보드·녹화 입력→작동하는 프로토타입·나레이션 생성→자동 테스트→필요한 장기 작업만 Persistent Mode로 분리하는 순서가 적합합니다. 사람은 정보 위계·브랜드 톤·반응형·키보드·접근성·모션 연속성과 영상 속 자막·제품·음성 해석, 자동화 범위·비용·외부 공개를 최종 승인해야 합니다.", tags: ["#GPT63Astra", "#시각디자인", "#영상이해", "#PersistentMode"]
+  },
+  {
     kind: "제품 소식", title: "Midjourney V9 — Thinking·4K 업스케일·단방향 타일을 추가한 주요 버전", category: "AI 디자인 뉴스", source: "Midjourney", publishedAt: "2026-12-09", collectedAt: "2026-12-13",
     url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", thumbnail: "https://docs.midjourney.com/hc/article_attachments/51040046389645",
     summary: "Midjourney가 V9을 기본 버전으로 공개했습니다. 더 긴 프롬프트와 텍스트 렌더링·세부 표현을 개선하고, `--thinking` 모드, SD·HD 결과를 4096px로 확대하는 4K 업스케일러, 가로나 세로 한 방향만 반복하는 `--tile x`·`--tile y`를 추가했습니다. V9 이미지 편집은 업데이트된 V8.2 Edit Model을 사용합니다.", impact: "AI 이미지 작업은 레이아웃·브랜드 제약이 담긴 긴 프롬프트→기본 V9 탐색→복잡한 컷만 Thinking 비교→V8.2 Edit Model로 인물·상품 일관성 수정→승인본만 4K 업스케일 순서가 적합합니다. 사람은 타이포그래피 오탈자, 얼굴·손·소품 변형, 브랜드 색·패턴 연결, 레퍼런스 권리와 업스케일 결과를 원본 크기에서 검수해야 합니다.", tags: ["#MidjourneyV9", "#ThinkingMode", "#4K업스케일", "#AI이미지"]
