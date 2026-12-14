@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma Community 커넥터 — 리서치·데이터·PR을 에이전트 작업에 직접 연결", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-14", collectedAt: "2026-12-15",
+    url: "https://help.figma.com/hc/en-us/articles/35440096186007-Use-verified-partner-MCP-connectors-with-the-Figma-agent-and-Figma-Make", thumbnail: "https://help.figma.com/hc/article_attachments/35704752258455",
+    summary: "Figma가 Community와 Agent 채팅에서 검증된 MCP 커넥터를 검색·설치하는 흐름을 공개했습니다. Notion·Dovetail·GitHub·Amplitude·zeroheight 등에서 리서치, 제품 데이터, 이슈와 디자인 시스템 문맥을 불러오고 필요한 경우 원본 도구에 작업을 다시 기록할 수 있습니다.", impact: "UI·UX 작업은 과업에 필요한 리서치·분석·디자인 시스템 커넥터만 선택→읽기 권한으로 근거 수집→프로토타입 생성·비평→승인된 작업만 쓰기 도구를 켜 원본 시스템에 반영하는 순서가 적합합니다. 사람은 계정·워크스페이스 범위, 도구별 Ask/Always/Never 권한, 외부 문서의 프롬프트 인젝션, 16MB 응답 제한, 사용자 근거·토큰·접근성·PR 내용과 실제 반영 결과를 검수해야 합니다.", tags: ["#FigmaAgent", "#MCP커넥터", "#사용자리서치", "#디자인핸드오프"]
+  },
+  {
+    kind: "실무 사례", title: "CodeRabbit — 디자이너가 Figma 초안에서 라이브 프리뷰·PR·출시까지", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-14", collectedAt: "2026-12-15",
+    url: "https://openai.com/business/customer-stories/coderabbit-design-production-codex/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+    summary: "CodeRabbit의 프로덕트 디자이너 Isabella Wang이 Figma 디자인을 Codex의 작동하는 프리뷰로 옮겨 주석·수정하고 PR로 출시하는 과정을 공개했습니다. 약 30개 방향을 탐색한 로딩 애니메이션은 전체 약 2시간, 최종 ASCII 버전은 약 20분에 제작됐으며 첫 프로덕션 변경도 입사 첫날 완료했습니다.", impact: "디자인-개발 흐름은 Figma에서 구조·상태 정의→Codex로 라이브 프리뷰→시각·동작 주석 반복→작은 PR→CodeRabbit 리뷰·Autofix→GitHub와 소형 화면 실기기 검수 순서가 적합합니다. 사람은 컴포넌트·토큰 연결, 텍스트 문자별 왕복 동작, GIF 속도·루프, GitHub Markdown 제약, 작은 화면·접근성·성능, 자동 수정 diff와 병합 책임을 최종 승인해야 합니다.", tags: ["#Codex", "#디자인투코드", "#프로토타이핑", "#PR검수"]
+  },
+  {
+    kind: "실무 사례", title: "Ask Microsoft — 클릭 경로 대신 고객 의도로 설계한 대화형 구매 UX", category: "UI·UX 뉴스", source: "Microsoft", publishedAt: "2026-12-10", collectedAt: "2026-12-15",
+    url: "https://www.microsoft.com/insidetrack/blog/rethinking-e-commerce-how-microsoft-is-reimagining-the-buying-journey-with-ai-agents/", thumbnail: "https://www.microsoft.com/insidetrack/blog/uploads/prod/2026/12/10983-Hero_image.jpg",
+    summary: "Microsoft가 35개 이상 상업 웹사이트·240개 시장·50개 언어의 고정 구매 경로를 고객 의도 중심 대화형 UX로 재설계한 Ask Microsoft 사례를 공개했습니다. 발견·비교·견적·지원 에이전트를 한 대화로 연결한 뒤 Azure 가입은 기존 경험 대비 16% 늘었고, 에이전트 견적 흐름의 긍정 피드백은 첫 30일에 3배였습니다.", impact: "커머스 UX는 고마찰 질문 선정→승인된 제품·가격·브랜드 콘텐츠로 근거 제한→발견·비교·견적 역할 분리→운영·전환·품질 지표 동시 계측→제한 배포와 반복 개선 순서가 적합합니다. 사람은 모든 견적, 법무·판매 핸드오프, 메시지 변경과 브랜드 톤을 승인하고, 익명 대화 패턴의 개인정보·편향, 잘못된 추천, 접근성, 실패 시 사람 연결과 되돌리기를 검수해야 합니다.", tags: ["#대화형UX", "#에이전트커머스", "#고객의도", "#휴먼검수"]
+  },
+  {
     kind: "제품 소식", title: "GPT-6.3 Astra — 시각 디자인·영상 이해·24시간 Persistent Mode를 결합한 플래그십 모델", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-11", collectedAt: "2026-12-14",
     url: "https://openai.com/index/introducing-gpt-6-3-astra/", thumbnail: "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/aa1b62eb-52d1-49a4-b9d2-b2fff24cc72c.586f05b4.jpg",
     summary: "OpenAI가 코딩·시각 디자인·전문 업무용 GPT-6.3 Astra를 ChatGPT, Codex, API에 공개했습니다. 855개 웹사이트 프롬프트 비교에서 평가자는 GPT-6.2 Astra 대비 약 5회 중 4회 6.3 결과를 선호했고, 오디오·비디오 이해와 최대 24시간 도구 사용·재검증을 지원하는 Persistent Mode를 추가했습니다.", impact: "UI·UX와 콘텐츠 제작은 기존 디자인 시스템·반응형·모션 규칙 제공→스케치·스토리보드·녹화 입력→작동하는 프로토타입·나레이션 생성→자동 테스트→필요한 장기 작업만 Persistent Mode로 분리하는 순서가 적합합니다. 사람은 정보 위계·브랜드 톤·반응형·키보드·접근성·모션 연속성과 영상 속 자막·제품·음성 해석, 자동화 범위·비용·외부 공개를 최종 승인해야 합니다.", tags: ["#GPT63Astra", "#시각디자인", "#영상이해", "#PersistentMode"]
