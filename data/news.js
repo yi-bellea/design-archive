@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma Agent 9가지 업데이트 — 메모리·스킬 가져오기·댓글 실행을 한 캔버스에", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-15", collectedAt: "2026-12-16",
+    url: "https://www.figma.com/blog/9-figma-agent-updates/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma가 파일 안의 목표·선호를 대화 간 기억하고, 모델·노력 수준을 선택하며, 후속 프롬프트를 대기열로 관리하는 Agent 업데이트를 공개했습니다. Community 스킬·플러그인 탐색, 외부 에이전트 스킬의 MCP 가져오기, 비디오·오디오 참조, 댓글의 @Figma 실행, 글래스 효과도 포함하며 일부 기능은 순차 배포됩니다.", impact: "UI·UX 작업은 파일별 디자인 시스템·리서치 결정을 메모리로 고정→공식·검증된 스킬 탐색 또는 MCP 가져오기→낮은 노력으로 초안→댓글 비평과 @Figma 수정→고난도 화면만 모델·노력 상향→캔버스 검수 순서가 적합합니다. 사람은 가져온 스킬의 출처·라이선스·유지보수와 커넥터 권한을 확인하고, 메모리가 오래된 결정을 재사용하지 않는지, 토큰·컴포넌트·반응형·접근성·영상 해석·댓글 의도와 크레딧 사용량을 최종 승인해야 합니다.", tags: ["#FigmaAgent", "#AgentSkills", "#디자인리뷰", "#MCP"]
+  },
+  {
+    kind: "새 기능", title: "Claude Code 2.1.348 — 디자인 동기화 누락·스크린리더·첨부 훅 개선", category: "AI 디자인 뉴스", source: "Anthropic GitHub", publishedAt: "2026-12-15", collectedAt: "2026-12-16",
+    url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.348", thumbnail: "https://opengraph.githubassets.com/4c8873bd0a5e8c98347f8535ec908440d4910153f7a18fe941e0df597da9a02f/anthropics/claude-code/releases/tag/v2.1.348",
+    summary: "Anthropic 공식 Claude Code 2.1.348이 `/design-sync`에서 일부 폰트·컴포넌트·문서가 빠지거나 토스트·대화상자가 잘리던 문제를 고쳤습니다. 프롬프트 훅에는 이미지·문서 첨부 경로를 전달하고, 스크린리더의 링크·신뢰 안내·작업 타이머·메뉴 편집과 화면 확대기의 선택 추적, 밝은 테마 대비도 개선했습니다.", impact: "공식 배포이며 Claude Code 상업 약관이 적용됩니다. 디자인 핸드오프는 2.1.348 이상으로 갱신→승인된 파일·첨부만 입력→`/design-sync` 실행→폰트·컴포넌트·문서와 토스트·대화상자 출력 대조→frontend-design→critique→design-system audit→accessibility→handoff 순으로 검수하는 편이 안전합니다. 사람은 훅이 받는 첨부 경로와 외부 전송 권한, 디자인 토큰·상태·오버레이 크롭, 키보드·스크린리더·명도 대비를 확인해야 하며 동기화 수정이 시각·코드 일치 자체를 보장하지는 않습니다.", tags: ["#ClaudeCode", "#DesignSync", "#접근성", "#디자인핸드오프"]
+  },
+  {
+    kind: "실무 사례", title: "Figma MCP 워크플로 — 기존 코드를 편집 가능한 온보딩 디자인·프로토타입으로", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-14", collectedAt: "2026-12-16",
+    url: "https://www.figma.com/blog/workflow-lab-mcp/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma가 Codex와 MCP로 코드에만 있던 가상 서비스 Tally의 온보딩 화면을 디자인 프레임으로 캡처하고, 경쟁 흐름 비교와 캔버스 댓글을 바탕으로 Airtable·Google Sheets 연결 화면을 수정한 과정을 공개했습니다. 분기 경로를 클릭형 프로토타입으로 연결한 뒤 Figma Agent가 실행 가능한 코드 레이어로 변환하고 다시 코드베이스의 PR로 넘깁니다.", impact: "UI·UX 개선은 실제 화면 캡처→전체 흐름·이탈 구간 배열→레퍼런스와 사용자 근거 비교→댓글로 보존·수정 조건 지정→Codex 초안→분기 프로토타입→코드 레이어 테스트→승인된 Figma 링크로 구현·PR 순서가 적합합니다. 사람은 캡처의 최신성, 데이터 근거, 모든 분기·오류·뒤로 가기, 컴포넌트·토큰 연결, 검증 상태·접근성·모션과 생성 코드 diff를 확인해야 하며 예시는 가상 제품이므로 전환 효과는 별도 사용자 테스트로 검증해야 합니다.", tags: ["#FigmaMCP", "#Codex", "#온보딩", "#디자인투코드"]
+  },
+  {
     kind: "새 기능", title: "Figma Community 커넥터 — 리서치·데이터·PR을 에이전트 작업에 직접 연결", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-14", collectedAt: "2026-12-15",
     url: "https://help.figma.com/hc/en-us/articles/35440096186007-Use-verified-partner-MCP-connectors-with-the-Figma-agent-and-Figma-Make", thumbnail: "https://help.figma.com/hc/article_attachments/35704752258455",
     summary: "Figma가 Community와 Agent 채팅에서 검증된 MCP 커넥터를 검색·설치하는 흐름을 공개했습니다. Notion·Dovetail·GitHub·Amplitude·zeroheight 등에서 리서치, 제품 데이터, 이슈와 디자인 시스템 문맥을 불러오고 필요한 경우 원본 도구에 작업을 다시 기록할 수 있습니다.", impact: "UI·UX 작업은 과업에 필요한 리서치·분석·디자인 시스템 커넥터만 선택→읽기 권한으로 근거 수집→프로토타입 생성·비평→승인된 작업만 쓰기 도구를 켜 원본 시스템에 반영하는 순서가 적합합니다. 사람은 계정·워크스페이스 범위, 도구별 Ask/Always/Never 권한, 외부 문서의 프롬프트 인젝션, 16MB 응답 제한, 사용자 근거·토큰·접근성·PR 내용과 실제 반영 결과를 검수해야 합니다.", tags: ["#FigmaAgent", "#MCP커넥터", "#사용자리서치", "#디자인핸드오프"]
