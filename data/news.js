@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Figma Agent in Slack — 대화 속 피드백을 디자인·보드·스펙으로 실행", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-16", collectedAt: "2026-12-17",
+    url: "https://help.figma.com/hc/en-us/articles/41842203241623-Work-with-the-Figma-agent-in-Slack", thumbnail: "https://help.figma.com/hc/article_attachments/45869028503703",
+    summary: "Figma가 Slack 채널·스레드에서 @Figma를 불러 대화와 첨부를 바탕으로 기존 디자인을 수정하고, 새 Design·FigJam·Slides·Specs 파일과 인터랙티브 프로토타입을 만들며, 관련 파일·컴포넌트를 찾는 에이전트를 공개했습니다. 작업 상태와 검토 링크도 같은 스레드에 공유합니다.", impact: "UI·UX 협업은 Slack 스레드에서 결정·근거 정리→대상 파일·화면과 보존 조건 명시→Agent가 주석 또는 별도 초안 생성→Figma 캔버스에서 비교·승인→확정된 변경만 반영하는 순서가 적합합니다. 사람은 관리자 승인과 파일 권한, 공개 채널에 노출되는 파일명·링크, 디자인 시스템·반응형·접근성·피드백 해석을 검수해야 합니다. Slack에서는 커넥터·커스텀 스킬·생성 플러그인·셰이더·내보내기를 쓸 수 없고 기존 Make 파일은 읽거나 편집할 수 없습니다.", tags: ["#FigmaAgent", "#Slack", "#디자인리뷰", "#협업워크플로"]
+  },
+  {
+    kind: "새 기능", title: "Figma 디자인 라이브러리 가이드라인 — Agent·MCP로 규칙을 편집·일괄 관리", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-16", collectedAt: "2026-12-17",
+    url: "https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library", thumbnail: "https://help.figma.com/hc/article_attachments/45860639661719",
+    summary: "Figma가 디자인 라이브러리의 가이드라인 파일을 편집기에서 직접 수정하거나 Figma Agent에 요청하고, MCP로 여러 파일을 추가·편집·삭제할 수 있게 했습니다. Markdown·텍스트·JSON을 지원하며 변경은 컴포넌트·변수·스타일과 함께 라이브러리에 게시해야 Agent가 사용합니다.", impact: "디자인 시스템 운영은 반복 오류·혼동되는 컴포넌트·필수 토큰 수집→3~8개의 짧은 규칙 파일로 정리→Agent 초안→디자이너의 실제 이름·예외·금지 패턴 검수→MCP 일괄 반영→라이브러리 게시→샘플 화면 회귀 확인 순서가 적합합니다. 사람은 존재하지 않는 토큰·베리언트 생성, 중복·상충 규칙, 접근성 예외와 게시 범위를 승인해야 합니다. 라이브러리당 총 200KB 제한이 있고 MCP는 파일 관리만 지원하며 생성 시 라이브러리 가이드라인을 문맥으로 쓰는 기능은 아직 지원하지 않습니다.", tags: ["#FigmaAgent", "#디자인시스템", "#Guidelines", "#FigmaMCP"]
+  },
+  {
+    kind: "제품 소식", title: "Canva Dream Lab — 15개 이상 이미지·영상·오디오 모델을 한 제작 스튜디오로", category: "AI 디자인 뉴스", source: "Canva", publishedAt: "2026-12-16", collectedAt: "2026-12-17",
+    url: "https://www.canva.com/newsroom/news/dream-lab-video-generation/", thumbnail: "https://content-management-files.canva.com/9e21bf41-6544-4dd5-8089-57b6d3fd1df9/DreamLabLaunchNewsroomBanner.png",
+    summary: "Canva가 Dream Lab을 15개 이상의 이미지·영상·오디오 생성 모델을 한곳에서 비교하는 제작 스튜디오로 확장했습니다. 최대 16개 참조로 키프레임을 만든 뒤 Kling·Seedance·MiniMax 영상과 음악·효과음을 생성하고, 길이·해상도·비율·스타일을 조정해 Magic Layers와 Canva 편집기로 넘길 수 있습니다. Free·Pro·Business에 제공됩니다.", impact: "브랜드 캠페인은 승인된 제품·인물·스타일 참조 준비→레시피로 프롬프트·모델·설정 초안→같은 샷을 여러 모델로 비교→키프레임·동작·사운드 승인→Magic Layers·타임라인에서 로고·자막·채널 비율 편집→게시 전 권리·접근성 검수 순서가 적합합니다. 사람은 모델별 지원 옵션과 비용, 상품·캐릭터 일관성, 텍스트·로고 정확성, 음악·참조 이미지 권리, 자막·오디오 설명과 최종 브랜드 톤을 승인해야 합니다.", tags: ["#CanvaDreamLab", "#멀티모델", "#AI영상", "#캠페인제작"]
+  },
+  {
     kind: "새 기능", title: "Figma Agent 9가지 업데이트 — 메모리·스킬 가져오기·댓글 실행을 한 캔버스에", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-15", collectedAt: "2026-12-16",
     url: "https://www.figma.com/blog/9-figma-agent-updates/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format",
     summary: "Figma가 파일 안의 목표·선호를 대화 간 기억하고, 모델·노력 수준을 선택하며, 후속 프롬프트를 대기열로 관리하는 Agent 업데이트를 공개했습니다. Community 스킬·플러그인 탐색, 외부 에이전트 스킬의 MCP 가져오기, 비디오·오디오 참조, 댓글의 @Figma 실행, 글래스 효과도 포함하며 일부 기능은 순차 배포됩니다.", impact: "UI·UX 작업은 파일별 디자인 시스템·리서치 결정을 메모리로 고정→공식·검증된 스킬 탐색 또는 MCP 가져오기→낮은 노력으로 초안→댓글 비평과 @Figma 수정→고난도 화면만 모델·노력 상향→캔버스 검수 순서가 적합합니다. 사람은 가져온 스킬의 출처·라이선스·유지보수와 커넥터 권한을 확인하고, 메모리가 오래된 결정을 재사용하지 않는지, 토큰·컴포넌트·반응형·접근성·영상 해석·댓글 의도와 크레딧 사용량을 최종 승인해야 합니다.", tags: ["#FigmaAgent", "#AgentSkills", "#디자인리뷰", "#MCP"]
