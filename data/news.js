@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Adobe 생성형 AI 제어 — Photoshop·Lightroom에서 기능 전체를 한 번에 끄기", category: "AI 디자인 뉴스", source: "Adobe", publishedAt: "2026-12-16", collectedAt: "2026-12-19",
+    url: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud", thumbnail: "https://blog.adobe.com/en/publish/2026/12/16/media_1237fea1e79590fed1dfa31dc7eb86e2d3ac0e617.png?width=1200&format=pjpg&optimize=medium",
+    summary: "Adobe가 Photoshop 28.1·Lightroom Classic 16.1·Lightroom 10.1에 내장 생성형 AI 기능을 한 번에 끄고 다시 켜는 환경설정을 추가했습니다. 비활성화하면 Photoshop의 Generative Fill·Expand와 Lightroom의 Generative Remove 같은 기능이 회색 처리되거나 숨겨지며, Select Subject·Masking 같은 비생성형 AI 기능은 유지됩니다.", impact: "사진·브랜드 제작은 프로젝트의 고객·편집·법무 정책 확인→생성형 AI 허용 여부를 앱 환경설정에 반영→작업자별 설정 확인→내보낸 파일의 Content Credentials·메타데이터와 변경 이력 검수 순으로 운영할 수 있습니다. 사람은 이 설정이 기존 파일 메타데이터와 타사 플러그인을 제어하지 않는 점, 기능이 기본 활성화되는 점, 팀원별 앱 버전·설정 차이와 실제 산출물의 생성형 편집 사용 여부를 최종 확인해야 합니다.", tags: ["#Adobe", "#Photoshop", "#Lightroom", "#AI거버넌스"]
+  },
+  {
     kind: "새 기능", title: "Canva×YouTube Shorts — 템플릿 발견에서 편집·게시까지 한 흐름으로", category: "디자인 일반", source: "Canva", publishedAt: "2026-12-16", collectedAt: "2026-12-18",
     url: "https://www.canva.com/newsroom/news/youtube-shorts-canva-integration/", thumbnail: "https://content-management-files.canva.com/cbe06057-ce5e-4506-9d98-89271c710ad4/BRCA26051_Newsroom_Banner.png",
     summary: "Canva가 YouTube Shorts용 비디오 템플릿 2만 개 이상과 Shorts의 Edit in Canva 라벨, Canva 영상 편집기에서 YouTube로 바로 게시하는 통합을 공개했습니다. 템플릿은 스타일로 필터링하고 클립·색·텍스트·보이스오버·음원을 편집할 수 있습니다.", impact: "숏폼 콘텐츠는 채널 톤·훅·세로 비율 정의→스타일 필터로 템플릿 선택→Brand Kit 기준으로 색·서체·카피 수정→음원·자막·크롭 미리보기→YouTube 게시 순으로 단일화할 수 있습니다. 사람은 템플릿 유사성과 채널 고유성, 첫 1~2초 정보 위계, 자막 가독성·안전 영역, 음원 권리와 최종 게시 계정을 검수해야 합니다.", tags: ["#CanvaVideo", "#YouTubeShorts", "#숏폼콘텐츠", "#템플릿워크플로"]
