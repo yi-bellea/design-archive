@@ -1,6 +1,21 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Canva×YouTube Shorts — 템플릿 발견에서 편집·게시까지 한 흐름으로", category: "디자인 일반", source: "Canva", publishedAt: "2026-12-16", collectedAt: "2026-12-18",
+    url: "https://www.canva.com/newsroom/news/youtube-shorts-canva-integration/", thumbnail: "https://content-management-files.canva.com/cbe06057-ce5e-4506-9d98-89271c710ad4/BRCA26051_Newsroom_Banner.png",
+    summary: "Canva가 YouTube Shorts용 비디오 템플릿 2만 개 이상과 Shorts의 Edit in Canva 라벨, Canva 영상 편집기에서 YouTube로 바로 게시하는 통합을 공개했습니다. 템플릿은 스타일로 필터링하고 클립·색·텍스트·보이스오버·음원을 편집할 수 있습니다.", impact: "숏폼 콘텐츠는 채널 톤·훅·세로 비율 정의→스타일 필터로 템플릿 선택→Brand Kit 기준으로 색·서체·카피 수정→음원·자막·크롭 미리보기→YouTube 게시 순으로 단일화할 수 있습니다. 사람은 템플릿 유사성과 채널 고유성, 첫 1~2초 정보 위계, 자막 가독성·안전 영역, 음원 권리와 최종 게시 계정을 검수해야 합니다.", tags: ["#CanvaVideo", "#YouTubeShorts", "#숏폼콘텐츠", "#템플릿워크플로"]
+  },
+  {
+    kind: "실무 사례", title: "Figma 코드 플랫폼 — 프로덕션 앱을 디자인 캔버스에서 안전하게 반복", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-15", collectedAt: "2026-12-18",
+    url: "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?auto=format&fit=max&h=918&q=75&w=1632",
+    summary: "Figma가 Sites의 브라우저 esbuild에서 Make·Agent Sandbox, Vite 미리보기, 사설 npm 레지스트리, S3 기반 μgit까지 디자인-코드 플랫폼을 확장한 구축 과정을 공개했습니다. 생산 코드와 디자인 시스템 패키지를 가져와 핫 리로드하고, 미리보기의 Point & Edit를 소스 수정으로 돌려보내는 구조입니다.", impact: "디자인-개발 핸드오프는 실제 저장소·디자인 시스템 패키지 연결→팀의 dev 명령으로 미리보기 검증→Point & Edit의 작은 시각 수정→에이전트의 복잡한 코드 수정→diff·브랜치·PR 검수 순으로 나눠야 합니다. 사람은 시맨틱 HTML, 토큰·컴포넌트 재사용, CSS 영향 범위, 스타일 외 기능 변경, 반응형·접근성·테스트와 구버전 마이그레이션을 최종 승인해야 합니다.", tags: ["#FigmaMake", "#디자인투코드", "#디자인시스템", "#샌드박스"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Canva Cut Through — AI 브랜드 이탈이 만드는 재작업 비용", category: "AI 디자인 뉴스", source: "Canva×The Harris Poll", publishedAt: "2026-12-16", collectedAt: "2026-12-18",
+    url: "https://www.canva.com/newsroom/news/cut-through-report-2/", thumbnail: "https://content-management-files.canva.com/1e95d53d-2bff-474d-a122-f212b8db3191/CutThroughArticle2_Banner.png",
+    summary: "Canva와 The Harris Poll이 7개 시장 2,827명을 조사해, 2,000명 규모 조직이 오프브랜드 시각물 재제작에 연간 3,750만 달러 상당을 쓴다고 추정했습니다. 임원의 96%는 AI 산출물이 브랜드에 맞는다고 보지만 크리에이티브 리더의 58%는 추가 검수 주기를, 57%는 대폭 수정을 겪는다고 답했습니다.", impact: "AI 콘텐츠 운영은 생성량보다 첫 통과율·수정 시간·브랜드 이탈·폐기율을 함께 측정하고, 승인 템플릿·잠긴 Brand Kit·역할별 권한·표본 검수를 생성 전에 배치해야 합니다. 디자인 리더는 로고·색·서체·보이스의 브랜드 일치도와 접근성·권리를 직접 검수하고, 3,750만 달러는 설문·평균 임금을 조합한 2,000명 조직 모델링 값임을 성과 보고에 명시해야 합니다.", tags: ["#브랜드일관성", "#AI거버넌스", "#재작업비용", "#디자인운영"]
+  },
+  {
     kind: "새 기능", title: "Figma Agent in Slack — 대화 속 피드백을 디자인·보드·스펙으로 실행", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-16", collectedAt: "2026-12-17",
     url: "https://help.figma.com/hc/en-us/articles/41842203241623-Work-with-the-Figma-agent-in-Slack", thumbnail: "https://help.figma.com/hc/article_attachments/45869028503703",
     summary: "Figma가 Slack 채널·스레드에서 @Figma를 불러 대화와 첨부를 바탕으로 기존 디자인을 수정하고, 새 Design·FigJam·Slides·Specs 파일과 인터랙티브 프로토타입을 만들며, 관련 파일·컴포넌트를 찾는 에이전트를 공개했습니다. 작업 상태와 검토 링크도 같은 스레드에 공유합니다.", impact: "UI·UX 협업은 Slack 스레드에서 결정·근거 정리→대상 파일·화면과 보존 조건 명시→Agent가 주석 또는 별도 초안 생성→Figma 캔버스에서 비교·승인→확정된 변경만 반영하는 순서가 적합합니다. 사람은 관리자 승인과 파일 권한, 공개 채널에 노출되는 파일명·링크, 디자인 시스템·반응형·접근성·피드백 해석을 검수해야 합니다. Slack에서는 커넥터·커스텀 스킬·생성 플러그인·셰이더·내보내기를 쓸 수 없고 기존 Make 파일은 읽거나 편집할 수 없습니다.", tags: ["#FigmaAgent", "#Slack", "#디자인리뷰", "#협업워크플로"]
