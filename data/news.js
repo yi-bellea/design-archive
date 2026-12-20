@@ -1,6 +1,16 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Claude Code 2.1.353 — MCP 스킬 정식 지원과 터미널 이미지 미리보기", category: "AI 디자인 뉴스", source: "Anthropic GitHub", publishedAt: "2026-12-18", collectedAt: "2026-12-20",
+    url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.353", thumbnail: "https://opengraph.githubassets.com/1/anthropics/claude-code/releases/tag/v2.1.353",
+    summary: "Anthropic 공식 Claude Code 2.1.353이 MCP 서버가 제공하는 스킬을 정식 지원하고, Ghostty·kitty의 전체 화면 기록에서 이미지 썸네일을 클릭해 확대하는 기능을 추가했습니다. 링크 주소 툴팁과 버튼·링크 포인터도 더해졌으며 타사 모델 제공자에서는 일부 화면 기능이 제외됩니다.", impact: "디자인 자동화는 신뢰할 MCP 서버 연결→`server:skill`의 출처·권한·유지보수 확인→frontend-design→critique→design-system audit→accessibility→handoff 순으로 실행하고, 각 단계의 이미지 썸네일과 diff를 함께 검수하는 흐름이 적합합니다. 사람은 서버가 제공한 지침·셸 명령과 외부 전송 범위, 토큰·컴포넌트·반응형·키보드·명도 대비·최종 개발 사양을 승인해야 하며, 정식 지원은 개별 스킬의 품질·라이선스·안전성을 보장하지 않습니다.", tags: ["#ClaudeCode", "#MCP", "#AgentSkills", "#디자인워크플로"]
+  },
+  {
+    kind: "실무 사례", title: "Figma Data OS — 500개 시각 표본으로 만든 Actor·Critic 디자인 스킬", category: "피그마 뉴스", source: "Figma", publishedAt: "2026-12-17", collectedAt: "2026-12-20",
+    url: "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/", thumbnail: "https://cdn.sanity.io/images/599r6htc/regionalized/1b25f8a78689911e6e83babb92fe5d00076a4460-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+    summary: "Figma 데이터 조직이 개인·팀·조직 맥락과 스킬, 원본 데이터 포인터를 Git 기반 Data OS로 관리하고, Figma Design·FigJam·Slides용 데이터 시각화를 Actor·Critic 스킬로 제작한 과정을 공개했습니다. 500개 이상의 좋은·나쁜 디자인 표본으로 Critic을 먼저 만든 뒤 Actor를 반복 개선했으며 파일럿 응답자의 절반 이상이 시각화·리포팅에 사용하고 한 사용자는 1회 작업에서 12시간 이상을 절감했다고 밝혔습니다.", impact: "정보 디자인 자동화는 정본 데이터·용어·접근 경로 등록→critic 기준에 데이터 무결성·메시지·위계·타이포·접근성 정의→actor로 차트·다이어그램 생성→critic 반복→사람이 해석·내러티브 작성→Figma에서 정밀 편집 순으로 구성할 수 있습니다. 사람은 공유 전 유용성·중복·민감정보·소유자를 승인하고, 수치·축·범례·색 대비·읽기 순서와 최종 주장을 검수해야 하며 12시간 절감은 단일 사용자 관찰치로 분리해 해석해야 합니다.", tags: ["#Figma", "#DataOS", "#데이터시각화", "#ActorCritic"]
+  },
+  {
     kind: "새 기능", title: "Adobe 생성형 AI 제어 — Photoshop·Lightroom에서 기능 전체를 한 번에 끄기", category: "AI 디자인 뉴스", source: "Adobe", publishedAt: "2026-12-16", collectedAt: "2026-12-19",
     url: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud", thumbnail: "https://blog.adobe.com/en/publish/2026/12/16/media_1237fea1e79590fed1dfa31dc7eb86e2d3ac0e617.png?width=1200&format=pjpg&optimize=medium",
     summary: "Adobe가 Photoshop 28.1·Lightroom Classic 16.1·Lightroom 10.1에 내장 생성형 AI 기능을 한 번에 끄고 다시 켜는 환경설정을 추가했습니다. 비활성화하면 Photoshop의 Generative Fill·Expand와 Lightroom의 Generative Remove 같은 기능이 회색 처리되거나 숨겨지며, Select Subject·Masking 같은 비생성형 AI 기능은 유지됩니다.", impact: "사진·브랜드 제작은 프로젝트의 고객·편집·법무 정책 확인→생성형 AI 허용 여부를 앱 환경설정에 반영→작업자별 설정 확인→내보낸 파일의 Content Credentials·메타데이터와 변경 이력 검수 순으로 운영할 수 있습니다. 사람은 이 설정이 기존 파일 메타데이터와 타사 플러그인을 제어하지 않는 점, 기능이 기본 활성화되는 점, 팀원별 앱 버전·설정 차이와 실제 산출물의 생성형 편집 사용 여부를 최종 확인해야 합니다.", tags: ["#Adobe", "#Photoshop", "#Lightroom", "#AI거버넌스"]
