@@ -1,6 +1,26 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "제품 소식", title: "Framer 플러그인 — ChatGPT·Codex에서 사이트 생성부터 게시까지", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-12-18", collectedAt: "2026-12-21",
+    url: "https://www.framer.com/blog/framer-chatgpt-plugin/", thumbnail: "https://framerusercontent.com/images/TFikm5TXRATkcUONBIru6YEocsE.png?height=900&width=1600",
+    summary: "Framer가 ChatGPT와 Codex에서 새 사이트·랜딩 페이지를 만들고, 기존 프로젝트의 히어로·섹션·CMS를 수정하며, 대화 안의 라이브 미리보기에서 확인한 뒤 게시하는 공식 플러그인을 공개했습니다. 결과는 별도 내보내기가 아니라 기존 Framer 캔버스·컴포넌트·CMS·브레이크포인트에 남고 모든 요금제에서 사용할 수 있습니다.", impact: "웹 제작은 승인된 캠페인 브리프·브랜드 규칙 연결→대화에서 페이지·섹션 초안 생성→라이브 미리보기에서 수정 요청→Framer 캔버스에서 간격·타이포·컴포넌트·CMS 확인→게시 전 SEO·분석 설정 검수 순으로 운영할 수 있습니다. 사람은 연결 계정과 대상 사이트, 기존 컴포넌트 재사용, 반응형·키보드·명도 대비·카피·링크·게시 도메인을 최종 승인해야 하며 라이브 미리보기가 실제 기기와 콘텐츠 변형을 대체하지는 않습니다.", tags: ["#Framer", "#ChatGPT", "#Codex", "#AI웹제작"]
+  },
+  {
+    kind: "실무 사례", title: "PerfectTed — 스케치·100개 시안에서 캠페인과 공급업체 도면까지", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-17", collectedAt: "2026-12-21",
+    url: "https://openai.com/business/customer-stories/perfectted/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+    summary: "PerfectTed가 ChatGPT로 손 스케치를 공급업체용 기술 도면으로 발전시키고, 촬영 계획마다 최대 100개의 시각 목업을 만들며, 캠페인 기획·실행 기간을 수개월에서 수주로 줄인 과정을 공개했습니다. 음성 브리프에서 이벤트용 3D 프린트 무대의 이미지와 제작 파일을 만들었고, 조직 전체 자동화는 이벤트팀에 약 600시간을 돌려줬다고 밝혔습니다.", impact: "브랜드·콘텐츠 제작은 러프 스케치·음성 브리프→다수의 시각 방향 탐색→마케터·디자이너의 컨셉 선정→규격·소재·패키지·현지 시장 조건 보완→공급업체 도면·촬영안→샘플·인쇄·캠페인 승인 순으로 구성할 수 있습니다. 사람은 100개 목업 중 브랜드 차별성, 치수·구조·재질의 제작 가능성, 제품·패키지 표기, 이미지 권리와 국가별 카피를 검수해야 하며 수개월→수주는 회사 자체 관찰치로 분리해 해석해야 합니다.", tags: ["#OpenAI", "#브랜드캠페인", "#패키지디자인", "#시각목업"]
+  },
+  {
+    kind: "실무 사례", title: "Mazda×OpenAI Astra — 자동차 형상·공력 시뮬레이션을 에이전트 반복으로", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-09", collectedAt: "2026-12-21",
+    url: "https://openai.com/index/mazda-openai-automotive-design-astra/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+    summary: "Mazda와 OpenAI가 설계·시뮬레이션 지침을 Codex 스킬로 만들고 Astra가 Siemens NX 형상 수정, HyperMesh 메시 생성, 충돌·OpenFOAM 공력 시뮬레이션을 반복한 사례를 공개했습니다. 충돌 부품은 기준 형상보다 거의 두 배의 에너지를 흡수했고, 전면 패널은 약 24시간에 수십 개 안을 시험해 국부 압력 손실을 12.8% 낮췄지만 고정밀 전체 차량 검증에서는 총 항력이 증가했습니다.", impact: "산업·제품 디자인은 성능 목표·제약·시뮬레이션 절차를 스킬로 명시→에이전트가 형상·메시·해석 반복→시각화·보고서로 민감한 형태 요소 확인→디자이너가 브랜드 실루엣과 비례 조정→고정밀 전체 시스템 검증 순으로 적용할 수 있습니다. 사람은 스킬의 단위·경계조건·안전 한계, CAD 형상 건전성, 시뮬레이션 수렴과 전면 개선이 후면 유동을 악화시키는 상호작용, 최종 조형 품질을 승인해야 하며 부분 지표 개선을 완성차 성능으로 오해하면 안 됩니다.", tags: ["#OpenAIAstra", "#Mazda", "#산업디자인", "#시뮬레이션"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Microsoft New Future of Work 2026 — AI 위임의 의도·감독·학습 설계", category: "UI·UX 뉴스", source: "Microsoft Research", publishedAt: "2026-12-17", collectedAt: "2026-12-21",
+    url: "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf", thumbnail: "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/NFW2026_slide1-720x720-1.jpg",
+    summary: "Microsoft Research의 2026 New Future of Work 보고서가 개인·팀·조직·사회 수준의 AI 작업 연구를 종합했습니다. 창의 과제를 수행한 15명은 처음부터 완전한 요구를 주기보다 대화 중 의도를 바꿨고 보존·확장·대체 여부를 거의 밝히지 않았으며, 목표·접근·산출 구조를 단계적으로 고르는 동적 UI가 결과 품질과 통제감을 높인 연구를 제시합니다.", impact: "생성형 UI·UX는 자유 대화만 두기보다 목표·대상·보존 조건→분석 접근→작업 분해→버전 비교→산출물 직접 수정의 가시적 제어를 제공하고, 에이전트가 새 요청을 기존 결과의 대체·확장·유지 중 무엇으로 해석했는지 확인받게 설계해야 합니다. 사람은 중요한 위임의 계획·근거·변경 범위와 접근성·오류 복구를 검수하고, 속도뿐 아니라 수정 비용·학습·공유 이해·감독 부담을 함께 측정해야 합니다.", tags: ["#MicrosoftResearch", "#HumanAI", "#생성형UI", "#사용자통제"]
+  },
+  {
     kind: "새 기능", title: "Claude Code 2.1.353 — MCP 스킬 정식 지원과 터미널 이미지 미리보기", category: "AI 디자인 뉴스", source: "Anthropic GitHub", publishedAt: "2026-12-18", collectedAt: "2026-12-20",
     url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.353", thumbnail: "https://opengraph.githubassets.com/1/anthropics/claude-code/releases/tag/v2.1.353",
     summary: "Anthropic 공식 Claude Code 2.1.353이 MCP 서버가 제공하는 스킬을 정식 지원하고, Ghostty·kitty의 전체 화면 기록에서 이미지 썸네일을 클릭해 확대하는 기능을 추가했습니다. 링크 주소 툴팁과 버튼·링크 포인터도 더해졌으며 타사 모델 제공자에서는 일부 화면 기능이 제외됩니다.", impact: "디자인 자동화는 신뢰할 MCP 서버 연결→`server:skill`의 출처·권한·유지보수 확인→frontend-design→critique→design-system audit→accessibility→handoff 순으로 실행하고, 각 단계의 이미지 썸네일과 diff를 함께 검수하는 흐름이 적합합니다. 사람은 서버가 제공한 지침·셸 명령과 외부 전송 범위, 토큰·컴포넌트·반응형·키보드·명도 대비·최종 개발 사양을 승인해야 하며, 정식 지원은 개별 스킬의 품질·라이선스·안전성을 보장하지 않습니다.", tags: ["#ClaudeCode", "#MCP", "#AgentSkills", "#디자인워크플로"]
