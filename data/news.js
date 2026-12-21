@@ -1,6 +1,11 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Runway Seedance 2.6 — 4K·네이티브 오디오와 편집·연장을 한 영상 흐름으로", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-17", collectedAt: "2026-12-22",
+    url: "https://runway.com/articles/how-to-use-seedance-2-6", thumbnail: "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/glass-flower-field-hero-4k-fe550776-d6ad-4292-9924-4549c87cf0b2.png",
+    summary: "Runway가 Seedance 2.6과 빠른 초안용 Flash를 공개했습니다. 텍스트·시작/끝 프레임·기존 영상과 최대 30개 이미지, 10개 영상, 10개 오디오 참조로 4~30초 영상을 만들고, 네이티브 오디오·최대 4K 출력과 기존 클립의 부분 편집·연장을 지원합니다.", impact: "브랜드·콘텐츠 영상은 참조마다 인물·제품·장소·카메라 역할 지정→Flash 720p로 구도·타이밍 초안→5~8초 단위 행동·사운드 비트 검수→승인 장면만 2.6의 1080p·4K로 제작→잘못된 구간만 편집·연장하는 순서가 적합합니다. 사람은 제품·인물 일관성, 카메라 동선, 대사·효과음, 브랜드 색, 참조 권리와 최종 크롭·압축을 승인해야 합니다.", tags: ["#Runway", "#Seedance26", "#AI영상", "#콘텐츠워크플로"]
+  },
+  {
     kind: "제품 소식", title: "Framer 플러그인 — ChatGPT·Codex에서 사이트 생성부터 게시까지", category: "AI 디자인 뉴스", source: "Framer", publishedAt: "2026-12-18", collectedAt: "2026-12-21",
     url: "https://www.framer.com/blog/framer-chatgpt-plugin/", thumbnail: "https://framerusercontent.com/images/TFikm5TXRATkcUONBIru6YEocsE.png?height=900&width=1600",
     summary: "Framer가 ChatGPT와 Codex에서 새 사이트·랜딩 페이지를 만들고, 기존 프로젝트의 히어로·섹션·CMS를 수정하며, 대화 안의 라이브 미리보기에서 확인한 뒤 게시하는 공식 플러그인을 공개했습니다. 결과는 별도 내보내기가 아니라 기존 Framer 캔버스·컴포넌트·CMS·브레이크포인트에 남고 모든 요금제에서 사용할 수 있습니다.", impact: "웹 제작은 승인된 캠페인 브리프·브랜드 규칙 연결→대화에서 페이지·섹션 초안 생성→라이브 미리보기에서 수정 요청→Framer 캔버스에서 간격·타이포·컴포넌트·CMS 확인→게시 전 SEO·분석 설정 검수 순으로 운영할 수 있습니다. 사람은 연결 계정과 대상 사이트, 기존 컴포넌트 재사용, 반응형·키보드·명도 대비·카피·링크·게시 도메인을 최종 승인해야 하며 라이브 미리보기가 실제 기기와 콘텐츠 변형을 대체하지는 않습니다.", tags: ["#Framer", "#ChatGPT", "#Codex", "#AI웹제작"]
