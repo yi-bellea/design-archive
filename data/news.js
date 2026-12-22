@@ -1,6 +1,16 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "ChatGPT Intelligent UI — 질문마다 네이티브 인터페이스를 생성하는 응답 시스템", category: "UI·UX 뉴스", source: "OpenAI", publishedAt: "2026-12-18", collectedAt: "2026-12-23",
+    url: "https://openai.com/index/how-we-built-intelligent-ui/", thumbnail: "https://cdn.openai.com/gpt-6/intelligent-ui/watch-sunset-0d4ab09c35b5/36.jpg",
+    summary: "OpenAI가 ChatGPT 답변을 Markdown·JavaScript·JSX 기반 프로그램으로 컴파일해 비교·다이어그램·퀴즈·슬라이더 등 질문에 맞는 상호작용 UI로 렌더링하는 Intelligent UI를 공개했습니다. 서버 컴파일러·클라이언트 런타임·플랫폼별 네이티브 렌더러를 분리하고 모델 작성 코드는 샌드박스에서 실행합니다.", impact: "생성형 UI는 사용자 의도·핵심 행동 정의→텍스트·비교·조정·시각화 중 최소 형식 선택→디자인 시스템 기본값 적용→스트리밍 중 상태 보존→실제 기기 검수 순으로 설계할 수 있습니다. 사람은 정보 위계·읽기 순서·키보드·명도 대비·오류 복구·로딩 상태, 플랫폼별 네이티브 동작과 모델 작성 코드의 외부 전송·권한 경계를 승인해야 합니다.", tags: ["#ChatGPT", "#IntelligentUI", "#생성형UI", "#HumanAI"]
+  },
+  {
+    kind: "실무 사례", title: "Imagine Documentaries — 아카이브 복원·프리비주얼을 진실성 검수와 함께", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-18", collectedAt: "2026-12-23",
+    url: "https://runway.com/news/customers/imagine-documentaries", thumbnail: "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/imagine-docu-case-study-1920x1080-9a7a905e-c5a7-48dd-92d0-6abdedb48e5d.png",
+    summary: "Imagine Documentaries가 실제 촬영 전 Seedance로 스타일·무드·카메라 커버리지를 프리비주얼하고, Runway로 저해상도 아카이브의 해상도·화면비·노이즈·슬로모션을 보정하는 작업을 공개했습니다. 교회 출입 다큐멘터리에서 사진 애니메이션을 실험했지만 최종 편집에는 쓰지 않았고, 최종본에 생성 도구를 쓸 때는 화면에 공개한다고 밝혔습니다.", impact: "다큐멘터리·브랜드 영상은 아카이브 권리·사실 범위 확인→고해상도 스캔 우선→AI 복원·프리비주얼 보조→원본과 프레임 단위 비교→감독·편집·법무 승인→최종 사용 공개 순으로 운영해야 합니다. 사람은 복원이 인물·장소·시점의 기록을 신설하지 않는지, 4:3 확장·느린 화면·로고 제거의 권리와 맥락, 생성 장면의 표시·출처·원본 보존을 최종 검수해야 합니다.", tags: ["#Runway", "#다큐멘터리", "#아카이브복원", "#프리비주얼"]
+  },
+  {
     kind: "새 기능", title: "Runway Seedance 2.6 — 4K·네이티브 오디오와 편집·연장을 한 영상 흐름으로", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-17", collectedAt: "2026-12-22",
     url: "https://runway.com/articles/how-to-use-seedance-2-6", thumbnail: "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/glass-flower-field-hero-4k-fe550776-d6ad-4292-9924-4549c87cf0b2.png",
     summary: "Runway가 Seedance 2.6과 빠른 초안용 Flash를 공개했습니다. 텍스트·시작/끝 프레임·기존 영상과 최대 30개 이미지, 10개 영상, 10개 오디오 참조로 4~30초 영상을 만들고, 네이티브 오디오·최대 4K 출력과 기존 클립의 부분 편집·연장을 지원합니다.", impact: "브랜드·콘텐츠 영상은 참조마다 인물·제품·장소·카메라 역할 지정→Flash 720p로 구도·타이밍 초안→5~8초 단위 행동·사운드 비트 검수→승인 장면만 2.6의 1080p·4K로 제작→잘못된 구간만 편집·연장하는 순서가 적합합니다. 사람은 제품·인물 일관성, 카메라 동선, 대사·효과음, 브랜드 색, 참조 권리와 최종 크롭·압축을 승인해야 합니다.", tags: ["#Runway", "#Seedance26", "#AI영상", "#콘텐츠워크플로"]
