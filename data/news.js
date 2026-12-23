@@ -1,6 +1,36 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "제품 소식", title: "Claude 3D Builds 베타 — 대화에서 편집 가능한 물체 모델과 제작 파일까지", category: "AI 디자인 뉴스", source: "Anthropic", publishedAt: "2026-12-21", collectedAt: "2026-12-24",
+    url: "https://claude.com/resources/articles/claude-3d-builds", thumbnail: "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
+    summary: "Anthropic이 Claude Pro·Max·Ultra에 새 아티팩트 유형인 3D Builds를 베타로 공개했습니다. 텍스트·사진·스케치·CAD 파일로 물체를 설계하고, 캔버스에서 치수와 사양을 수정하며, 동작·응력을 시뮬레이션한 뒤 3D 프린팅이나 추가 CAD 편집용 파일을 내보낼 수 있습니다.", impact: "제품 디자인에서는 사용 환경·실측 치수·제작 방식 입력 → 분해도에서 부품 간섭 확인 → 시뮬레이션으로 수정 후보 선별 → CAD에서 치수·공차 확인 → 실물 시제품 시험 순으로 적용할 수 있습니다. 디자이너와 제작 담당자는 조립 순서, 소재와 가공 공차를 확인하고 하중이 걸리는 부분은 실물에서 검증합니다.", tags: ["#Claude", "#3DBuilds", "#제품디자인", "#프로토타이핑"]
+  },
+  {
+    kind: "새 기능", title: "Tripo H3.5 — 텍스트·다중 이미지에서 지오메트리 밀도를 선택해 3D 메시 생성", category: "AI 디자인 뉴스", source: "Tripo Developers", publishedAt: "2026-12-21", collectedAt: "2026-12-24",
+    url: "https://developers.tripo3d.ai/en/blog/h35-official-release", thumbnail: "https://developers.tripo3d.ai/assets/images/developer/notices/h35-official-release/cover-en.webp",
+    summary: "Tripo가 H3.5를 정식 공개했습니다. Tripo API에서 텍스트·단일 이미지·다중 시점 이미지로 3D 메시를 만들고 지오메트리 옵션에 따라 삼각형 면 수를 표준 최대 200만, 상세 최대 500만까지 설정할 수 있습니다. Runway Dev에도 같은 날 추가됐습니다.", impact: "브랜드용 제품 목업은 정면·측면·후면 레퍼런스 정리 → 표준 메시로 실루엣 검토 → 디테일이 필요한 모델만 상세 옵션 적용 → 납품 환경에 맞춰 리토폴로지 순으로 작업할 수 있습니다. 아티스트는 실제 제품과 비례·모서리·이음부를 대조하고, 가려진 면의 추정 형상과 메시 경량화 뒤의 외형 변화를 검수합니다.", tags: ["#Tripo", "#RunwayDev", "#3D메시", "#제품목업"]
+  },
+  {
+    kind: "실무 사례", title: "CRITTERZ — 영화의 콘셉트 아트와 모션을 Unreal Engine 게임으로 확장", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-21", collectedAt: "2026-12-24",
+    url: "https://openai.com/index/next-generation-game-development/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg?fm=webp&q=50&w=3840",
+    summary: "OpenAI와 Native Foreign·Amersia가 영화 영상과 2D 콘셉트 아트를 GPT-Ada에 제공해 CRITTERZ의 캐릭터·섬·애니메이션을 Unreal Engine 게임으로 재구성했습니다. Codex로 만든 Character Studio에서 아티스트가 눈썹·눈꺼풀·입을 따로 조정했으며, 실행 가능한 게임을 연구 프리뷰로 공개했습니다.", impact: "영상 IP를 인터랙티브 콘텐츠로 확장할 때는 승인된 콘셉트 아트와 동작 표본 정리 → 캐릭터·환경 초안 제작 → 조작 가능한 짧은 구간에서 이동·표정 시험 → 아트 디렉션 검수 순으로 진행할 수 있습니다. 아티스트와 개발자는 원작 실루엣과 동작 타이밍, 새 시점에서 본 재질과 충돌, 대상 기기 프레임률을 확인합니다.", tags: ["#OpenAI", "#UnrealEngine", "#게임프로토타입", "#캐릭터애니메이션"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Canva Devloop Evals — 생성 디자인·영상의 변경 효과를 사람 평가와 비교", category: "AI 디자인 뉴스", source: "Canva Research", publishedAt: "2026-12-21", collectedAt: "2026-12-24",
+    url: "https://www.canva.com/newsroom/news/automatic-ai-evaluation-devloop-evals/", thumbnail: "https://content-management-files.canva.com/744d3f6c-3957-40f8-a72c-2166a4091c67/9.png",
+    summary: "Canva Research가 디자인 생성에서 출발해 30개 이상 팀과 11종의 입력·출력 유형을 지원하는 사내 평가 라이브러리 Devloop Evals를 소개했습니다. 이미지→영상 실험에서 자동 채점은 사람이 선호한 영상에 대체로 더 높은 점수를 줬지만, 절대 점수와 평가 항목별 일치도에는 차이가 있었습니다.", impact: "생성 디자인 모델을 바꿀 때는 같은 입력 세트에서 한 번에 하나의 변경을 비교하고, 색 대비·브랜드 색 유지·영상 움직임처럼 검수 항목을 따로 채점할 수 있습니다. 디자이너는 자동 평가와 사람 판단이 갈리는 사례를 직접 보고, 평가 기준·채점 프롬프트·모델 설정의 버전을 함께 고정한 뒤 배포 여부를 판단합니다.", tags: ["#CanvaResearch", "#생성디자인", "#품질평가", "#디자이너검수"]
+  },
+  {
+    kind: "새 기능", title: "Webflow MCP — 접근성·SEO 감사와 백업, 게시 권한 분리", category: "UI·UX 뉴스", source: "Webflow", publishedAt: "2026-12-17", collectedAt: "2026-12-24",
+    url: "https://webflow.com/updates/mcp-backup-restore-audits", thumbnail: "https://cdn.prod.website-files.com/687e8d1b96312cc631cafec7/6b2286a12297d0ef8c0dda42_MCP%202.4_1200px.png",
+    summary: "Webflow가 MCP 서버에서 사이트 백업·복구, Audit 패널의 접근성·SEO 검사, 컴포넌트 슬롯의 기본 콘텐츠 관리를 지원합니다. 게시와 복구는 각각 별도 도구로 제어하며, 읽기 전용 클라이언트도 사이트·페이지·폼 정보를 조회할 수 있습니다.", impact: "웹 릴리스에서는 읽기 권한으로 대체 텍스트·제목 위계·메타데이터 감사 → 승인된 변경 전 백업 → 스테이징에서 수정 전후 비교 → 담당자 승인 후 게시 순서로 운영할 수 있습니다. 디자이너는 키보드 흐름, 스크린리더 읽기 순서, 대체 텍스트의 의미를 실제 페이지에서 확인합니다.", tags: ["#Webflow", "#MCP", "#접근성감사", "#웹게시"]
+  },
+  {
+    kind: "실무 사례", title: "Lexus × AKQA — CG로 차량 형상을 제어한 4K 겨울 캠페인", category: "디자인 일반", source: "AKQA", publishedAt: "2026-12-15", collectedAt: "2026-12-24",
+    url: "https://www.akqa.com/news/lexus-launches-4k-ai-winter-film-space-to-see-created-with-akqas-virtual-studio/", thumbnail: "https://images.ctfassets.net/feazk3r7m969/6VnQP3pkVXOeXyjOLurQWe/870e7b20fdddc7687418ade73257353b/20261202_Virtual_Studio_Lexus_TZ_Winter_01_16-9.webp?fm=webp&q=70&w=3840",
+    summary: "AKQA Virtual Studio가 CG와 ControlNet을 결합해 Lexus TZ의 겨울 캠페인 Space to See를 4K로 제작했습니다. 공식 원문에 캠페인 장면과 스토리보드·차량 3D 검수·생성·리터칭·편집 과정이 공개됐고, 유럽 TV·디지털·전시장 화면을 대상으로 제작했습니다.", impact: "브랜드 영상은 스토리보드에서 차량 식별 각도를 고정 → 승인된 3D 형상을 참조로 컷 생성 → 리터칭·색보정 → 매체별 프레이밍 확인 순으로 제작할 수 있습니다. 아트 디렉터와 브랜드 담당자는 프레임마다 차체 비례·램프·실내 배치, 컷 사이 조명 연속성, TV와 전시장 화면의 안전 영역을 검수합니다.", tags: ["#AKQA", "#Lexus", "#AI영상", "#브랜드캠페인"]
+  },
+  {
     kind: "새 기능", title: "ChatGPT Intelligent UI — 질문마다 네이티브 인터페이스를 생성하는 응답 시스템", category: "UI·UX 뉴스", source: "OpenAI", publishedAt: "2026-12-18", collectedAt: "2026-12-23",
     url: "https://openai.com/index/how-we-built-intelligent-ui/", thumbnail: "https://cdn.openai.com/gpt-6/intelligent-ui/watch-sunset-0d4ab09c35b5/36.jpg",
     summary: "OpenAI가 ChatGPT 답변을 Markdown·JavaScript·JSX 기반 프로그램으로 컴파일해 비교·다이어그램·퀴즈·슬라이더 등 질문에 맞는 상호작용 UI로 렌더링하는 Intelligent UI를 공개했습니다. 서버 컴파일러·클라이언트 런타임·플랫폼별 네이티브 렌더러를 분리하고 모델 작성 코드는 샌드박스에서 실행합니다.", impact: "생성형 UI는 사용자 의도·핵심 행동 정의→텍스트·비교·조정·시각화 중 최소 형식 선택→디자인 시스템 기본값 적용→스트리밍 중 상태 보존→실제 기기 검수 순으로 설계할 수 있습니다. 사람은 정보 위계·읽기 순서·키보드·명도 대비·오류 복구·로딩 상태, 플랫폼별 네이티브 동작과 모델 작성 코드의 외부 전송·권한 경계를 승인해야 합니다.", tags: ["#ChatGPT", "#IntelligentUI", "#생성형UI", "#HumanAI"]
