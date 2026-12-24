@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Photoroom Video Ad Maker — 제품 사진과 템플릿으로 Muse 2 광고 제작", category: "AI 디자인 뉴스", source: "Photoroom", publishedAt: "2026-12-22", collectedAt: "2026-12-25",
+    url: "https://www.photoroom.com/inside-photoroom/muse-2-video-ad-maker", thumbnail: "https://storyblok-cdn.photoroom.com/f/191576/1200x630/d45bc3cf75/muse2-share-1200x630.jpg/m/1200x0/filters:format(jpeg):quality(80):no_upscale()",
+    summary: "Photoroom이 Video Ad Maker에 Meta의 Muse 2를 추가했습니다. 제품 사진이나 광고 템플릿을 바탕으로 영상과 음성을 함께 생성하며, 입력창에서 형식·길이·인물·오디오·언어를 설정할 수 있습니다. 12월 22일부터 웹에 순차 적용되며 모바일 앱 지원은 추후 예정입니다.",
+    impact: "숏폼 광고는 승인된 제품 사진과 제품 사용 장면을 정한 뒤, 채널별 길이와 언어로 시안을 뽑아 비교할 수 있습니다. 게시 전 담당자가 첫 프레임과 클로즈업의 라벨·색·비례를 원본과 대조하고, 손의 제품 사용 동작과 음성·자막의 광고 문구를 검수합니다.",
+    tags: ["#Photoroom", "#Muse2", "#숏폼광고", "#제품사진"]
+  },
+  {
+    kind: "제품 소식", title: "Higgsfield Anime Studio — 대본과 캐릭터 설정을 장면 제작에 연결", category: "AI 디자인 뉴스", source: "Higgsfield", publishedAt: "2026-12-19", collectedAt: "2026-12-25",
+    url: "https://higgsfield.ai/blog/meet-higgsfield-anime-studio", thumbnail: "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/6183ee2a1d4c987704ca1d12a94e2708184f7396-5760x3240.jpg",
+    summary: "Higgsfield가 대본·만화·아이디어로 3~45초 애니메이션 장면을 만드는 Anime Studio를 출시했습니다. 프로젝트에서 대본을 에피소드와 장면으로 나누고 캐릭터·장소·소품을 저장해 재사용할 수 있습니다. 소리가 포함된 480p 또는 1080p 영상을 출력하며 유료 요금제에서 제공합니다.",
+    impact: "캐릭터 캠페인은 대본을 장면별로 나누고 캐릭터의 기본 외형과 의상 변형을 먼저 승인한 뒤, 자산을 재사용해 480p 시안에서 컷 연결을 검토하고 확정 장면을 1080p로 제작할 수 있습니다. 아트 디렉터가 장면 사이의 실루엣·색·소품 일관성과 참조 이미지 권리를 확인하고, 편집자가 대사 타이밍과 자막을 검수합니다.",
+    tags: ["#Higgsfield", "#AnimeStudio", "#캐릭터디자인", "#스토리보드"]
+  },
+  {
+    kind: "새 기능", title: "ChatGPT Voice — GPT-Live-1.2로 카메라와 공유 화면을 실시간 대화에 연결", category: "UI·UX 뉴스", source: "OpenAI", publishedAt: "2026-12-18", collectedAt: "2026-12-25",
+    url: "https://openai.com/index/introducing-gpt-live-1-2/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    summary: "OpenAI가 GPT-Live-1.2에 실시간 양방향 영상을 추가했습니다. ChatGPT의 Plus·Pro·Business·Enterprise 사용자는 iOS·Android 음성 대화에서 카메라 영상이나 공유 화면을 보여주고 즉시 안내받을 수 있습니다. API에서는 응답을 시작하는 적극성을 조정할 수 있습니다.",
+    impact: "음성 온보딩은 카메라·화면 공유 권한 요청부터 현재 화면 안내, 사용자의 끼어들기, 공유 종료까지를 한 흐름으로 프로토타이핑할 수 있습니다. 디자인 검수에서는 화면 전환 뒤 오래된 안내가 이어지는지, 사용자가 발화를 취소하고 공유를 종료할 수 있는지, 공유 상태를 보조 기술로도 확인할 수 있는지 점검합니다.",
+    tags: ["#OpenAI", "#GPTLive", "#음성UX", "#화면공유"]
+  },
+  {
+    kind: "실무 사례", title: "Framestore — 생성형 AI로 기초 형상을 만들고 캐릭터 연기는 수작업으로", category: "AI 디자인 뉴스", source: "Framestore", publishedAt: "2026-12-15", collectedAt: "2026-12-25",
+    url: "https://www.framestore.com/work/spare-thought-santa", thumbnail: "https://www.framestore.com/sites/default/files/styles/full_width_688_x_variable_height/public/2026-12/Santa_sitting_2026_Youtube_thumbnail.jpg?itok=xFKuVAPU",
+    summary: "Framestore 디자인 스튜디오는 단편 Spare a Thought for Santa에서 생성형 AI로 산타의 기초 지오메트리와 배경을 만들었습니다. 아티스트가 캐릭터 형상을 다듬고 직접 리깅과 애니메이션을 맡았으며, 배경은 콘셉트 드로잉을 바탕으로 생성해 최종 합성했습니다. 제작 페이지에 완성본과 비하인드가 공개돼 있습니다.",
+    impact: "캐릭터 영상은 콘셉트 드로잉 승인 후 기초 형상과 배경 생성을 병렬로 진행하고, 캐릭터는 리깅과 연기 테스트를 거쳐 합성팀에 넘길 수 있습니다. 모델러는 관절과 얼굴의 변형을 확인하고, 아트 디렉터는 장면마다 실루엣·광원 방향·배경 원근이 이어지는지 검수합니다.",
+    tags: ["#Framestore", "#캐릭터애니메이션", "#합성", "#VFX"]
+  },
+  {
+    kind: "실무 사례", title: "Brand Atelier × Designplus — 생성형 캠페인 영상에서 상품 탐색까지", category: "UI·UX 뉴스", source: "Brand Atelier", publishedAt: "2026-12-12", collectedAt: "2026-12-25",
+    url: "https://www.brandatelier.studio/portfolio/designplus-christmas-immersive-campaign", thumbnail: "https://www.brandatelier.studio/projects/designplus-christmas/web-experience/wardrobe-portal-still-800.webp",
+    summary: "Brand Atelier가 가구 브랜드 Designplus를 위해 생성형 AI로 만든 70초 세로 영상, 데스크톱·모바일 랜딩 페이지, 일별 캠페인 소재를 제작했습니다. 랜딩 페이지는 영상 속 옷장 장면에서 시작해 스크롤에 따라 가구 7종의 이름·규격·구매 링크를 보여줍니다. 사례 원문에 실제 화면과 흐름이 공개돼 있습니다.",
+    impact: "브랜드 캠페인은 대표 장면에 등장할 상품을 먼저 확정하고, 영상과 첫 화면에서 같은 시각 요소를 써서 상품 탐색으로 연결할 수 있습니다. 디자이너는 생성 장면의 가구 비례와 마감이 실제 상품과 일치하는지 확인하고, 모바일 스크롤·동작 줄이기 설정에서도 규격과 구매 링크에 접근할 수 있는지 검수합니다.",
+    tags: ["#BrandAtelier", "#브랜드캠페인", "#스크롤인터랙션", "#이커머스UX"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Photoroom 이미지 평가 — 상품 사진의 디테일 보존을 모델별로 비교", category: "AI 디자인 뉴스", source: "Photoroom", publishedAt: "2026-12-01", collectedAt: "2026-12-25",
+    url: "https://www.photoroom.com/blog/which-ai-image-model-makes-the-least-ai-slop", thumbnail: "https://storyblok-cdn.photoroom.com/f/191576/1440x957/430206b866/01_fig_human_models.png",
+    summary: "Photoroom은 6개 공급사의 이미지 모델 15종을 비교하고 복잡한 상품의 원본 디테일 보존을 평가했습니다. 자체 평가기에서 Seedream 5.0 Pro (fast)의 보존 통과율은 42.9%, GPT-Image-2.5 Sunburst는 38.8%였습니다. 별도 검수 표본에서 평가기와 사람의 이미지별 판정은 59% 일치했습니다.",
+    impact: "이커머스 이미지 제작에서는 로고·버클·단추·인쇄 문구처럼 구매에 영향을 주는 항목을 검수표로 정하고, 모델별 결과를 같은 원본과 대조합니다. 통과율은 공급사가 고른 난도 높은 표본과 자체 평가기에 따른 수치이므로, 운영 기준은 자사 상품군으로 재검증하고 담당자가 최종 이미지를 승인합니다.",
+    tags: ["#Photoroom", "#제품이미지", "#AI평가", "#이커머스"]
+  },
+  {
     kind: "제품 소식", title: "Claude 3D Builds 베타 — 대화에서 편집 가능한 물체 모델과 제작 파일까지", category: "AI 디자인 뉴스", source: "Anthropic", publishedAt: "2026-12-21", collectedAt: "2026-12-24",
     url: "https://claude.com/resources/articles/claude-3d-builds", thumbnail: "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
     summary: "Anthropic이 Claude Pro·Max·Ultra에 새 아티팩트 유형인 3D Builds를 베타로 공개했습니다. 텍스트·사진·스케치·CAD 파일로 물체를 설계하고, 캔버스에서 치수와 사양을 수정하며, 동작·응력을 시뮬레이션한 뒤 3D 프린팅이나 추가 CAD 편집용 파일을 내보낼 수 있습니다.", impact: "제품 디자인에서는 사용 환경·실측 치수·제작 방식 입력 → 분해도에서 부품 간섭 확인 → 시뮬레이션으로 수정 후보 선별 → CAD에서 치수·공차 확인 → 실물 시제품 시험 순으로 적용할 수 있습니다. 디자이너와 제작 담당자는 조립 순서, 소재와 가공 공차를 확인하고 하중이 걸리는 부분은 실물에서 검증합니다.", tags: ["#Claude", "#3DBuilds", "#제품디자인", "#프로토타이핑"]
