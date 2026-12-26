@@ -1,6 +1,41 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Krea MCP — 클라우드 Blender에서 편집 가능한 3D 장면 렌더링", category: "AI 디자인 뉴스", source: "Krea", publishedAt: "2026-12-24", collectedAt: "2026-12-27",
+    url: "https://www.krea.ai/features/gpus", thumbnail: "https://www.krea.ai/_app/ccbe3ba9dd701f81/immutable/assets/hero-city.1ZBDZNq-.webp",
+    summary: "Krea MCP가 Claude와 ChatGPT에서 Blender가 설치된 클라우드 GPU를 사용할 수 있게 했습니다. 에이전트는 장면 설명을 받아 정지 이미지나 루프를 렌더링하고 Blender 프로젝트와 스크립트를 저장할 수 있습니다. GPU 사용량은 Krea의 컴퓨트 단위로 과금됩니다.",
+    impact: "제품 CGI나 모션 시안은 치수·재질·카메라를 지정하고 GPU 비용 상한을 승인한 뒤 저해상도 초안을 비교합니다. 디자이너가 실제 제품 비례와 반사, 루프 접합부를 검수한 뒤 최종 렌더링을 요청하고, 전달받은 Blender 파일을 열어 조명과 카메라를 수정할 수 있는지 확인합니다.",
+    tags: ["#Krea", "#Claude", "#Blender", "#3D렌더링"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "OpenAI Animating worlds — 카메라와 조명을 다시 편집할 수 있는 3D 애니메이션", category: "AI 디자인 뉴스", source: "OpenAI", publishedAt: "2026-12-23", collectedAt: "2026-12-27",
+    url: "https://openai.com/index/animating-worlds/", thumbnail: "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+    summary: "OpenAI가 GPT-Ada로 캐릭터·환경·카메라를 구성한 편집형 3D 애니메이션 연구를 공개했습니다. 갤러리에서 렌더와 메시를 비교할 수 있으며, 모델 조기 접근은 Voyager 프로그램의 일부 기업과 연구 조직에 제공됩니다.",
+    impact: "프리비주얼 도구를 비교할 때 승인된 장면에서 조명이나 표정 타이밍 하나만 수정해 보고 다른 자산과 카메라가 유지되는지 확인할 수 있습니다. 제작 담당자는 메시의 편집 가능성, 샷 간 캐릭터 일관성, 기존 3D 제작 환경에서 장면을 다시 열고 렌더링할 수 있는지 검수합니다.",
+    tags: ["#OpenAI", "#Voyager", "#3D애니메이션", "#프리비주얼"]
+  },
+  {
+    kind: "실무 사례", title: "Snig × Ventoxx — 기존 제품 사진을 재가공해 B2B 제품 페이지에 적용", category: "UI·UX 뉴스", source: "Snig", publishedAt: "2026-12-22", collectedAt: "2026-12-27",
+    url: "https://www.snig.digital/projects/ventoxx", thumbnail: "https://cdn.prod.website-files.com/678ac91180cc75d55ee6d213/6b26ca27b480f642f61e3473_6b26c9ad157f4dcbb55b7943_ventoxx-home-cover.webp",
+    summary: "Snig가 환기 장비 업체 Ventoxx의 기존 제품 사진을 AI로 재가공해 B2B 사이트에 적용했습니다. 고객은 최종 문구가 담긴 코드 프로토타입에서 전체 페이지를 검토했고, 제작팀은 UI 키트와 호버·모션 명세를 준비한 뒤 WordPress 구현을 디자인과 대조했습니다.",
+    impact: "촬영 없이 제품 페이지를 리뉴얼할 때는 실제 사진과 사양서를 기준으로 재가공 범위를 정하고, 제품 카드와 상세 화면에서 같은 모델로 인식되는지 확인합니다. 담당자가 원본과 흡배기구·조작부·색상을 대조하고, 배포 전 문서 팝업과 파트너 문의 동작을 모바일과 키보드로 점검합니다.",
+    tags: ["#제품사진", "#B2B웹디자인", "#프로토타입", "#개발핸드오프"]
+  },
+  {
+    kind: "제품 소식", title: "Luma Build 베타 — 제작 보드에서 프리비주얼 도구를 만들고 공유", category: "AI 디자인 뉴스", source: "Luma", publishedAt: "2026-12-21", collectedAt: "2026-12-27",
+    url: "https://lumalabs.ai/news/introducing-luma-build", thumbnail: "https://static.cdn-luma.com/files/sanity/09525937-0074-435b-a9c7-b4503b1bf0b8.jpg",
+    summary: "Luma가 제작 캔버스 안에서 도구를 찾아 쓰거나 복제·수정하고, 자연어로 새 도구를 만들어 공유하는 Luma Build를 순차 공개했습니다. 초기 도구에는 Dream Lab의 3D 프리비주얼 편집기 Blockout Buddy와 Motion Studio가 포함되며 앱 생성과 실행에는 Luma 크레딧이 듭니다.",
+    impact: "캠페인 프리비주얼에서는 기존 도구로 카메라와 배우 배치를 한 샷에 시험한 뒤, 반복에 필요한 조작만 남긴 버전을 만들어 팀과 공유할 수 있습니다. 담당자는 입력 에셋과 결과물의 보드 복귀, 수정본의 재현성, 팀별 접근 권한과 크레딧 소모를 확인합니다.",
+    tags: ["#LumaBuild", "#프리비주얼", "#노코드", "#영상제작"]
+  },
+  {
+    kind: "실무 사례", title: "Glassy Films × TotalEnergies — 브랜드 캐릭터 비례를 정하고 4K 광고로 제작", category: "AI 디자인 뉴스", source: "Glassy Films", publishedAt: "2026-12-04", collectedAt: "2026-12-27",
+    url: "https://glassyfilms.com/projects/totalenergies-navidad-2026/", thumbnail: "https://glassyfilms.com/web/wp-content/uploads/2026/12/totalenergies-navidad-sonia-ramirez-15-1920x1080.webp",
+    summary: "Glassy Films가 TotalEnergies의 크리스마스 광고를 손으로 그린 스토리보드에서 시작해 생성형 AI로 제작했습니다. 브랜드 가이드 기반 캐릭터 시트와 배역별 크기 비교표를 만든 뒤 저해상도 초안을 검토하고, 선택한 샷을 4K로 제작했습니다. 공식 사례는 스토리보드에서 최종 프레임까지의 비교를 공개합니다.",
+    impact: "브랜드 캐릭터 영상은 스토리보드 승인, 캐릭터 시트와 크기 비교표 확정, 저해상도 샷 검토, 최종 렌더링 순으로 진행할 수 있습니다. 아트디렉터는 컷마다 털 색과 몸 비례가 브랜드 가이드에 맞는지, 세로·4:5 버전에서도 인물 관계와 소품이 읽히는지 검수합니다.",
+    tags: ["#브랜드캐릭터", "#스토리보드", "#캠페인영상", "#생성형AI"]
+  },
+  {
     kind: "새 기능", title: "Photoroom Video Ad Maker — 제품 사진과 템플릿으로 Muse 2 광고 제작", category: "AI 디자인 뉴스", source: "Photoroom", publishedAt: "2026-12-22", collectedAt: "2026-12-25",
     url: "https://www.photoroom.com/inside-photoroom/muse-2-video-ad-maker", thumbnail: "https://storyblok-cdn.photoroom.com/f/191576/1200x630/d45bc3cf75/muse2-share-1200x630.jpg/m/1200x0/filters:format(jpeg):quality(80):no_upscale()",
     summary: "Photoroom이 Video Ad Maker에 Meta의 Muse 2를 추가했습니다. 제품 사진이나 광고 템플릿을 바탕으로 영상과 음성을 함께 생성하며, 입력창에서 형식·길이·인물·오디오·언어를 설정할 수 있습니다. 12월 22일부터 웹에 순차 적용되며 모바일 앱 지원은 추후 예정입니다.",
