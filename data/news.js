@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "실무 사례", title: "Meshy × Claude Code — 콘셉트 이미지에서 조립용 STL 6개로", category: "AI 디자인 뉴스", source: "Meshy", publishedAt: "2026-12-25", collectedAt: "2026-12-28",
+    url: "https://www.meshy.ai/tutorials/3d-printed-book-nook", thumbnail: "https://cdn.meshy.ai/tutorials/3d-printed-book-nook/3d-printed-book-nook-parts-sizes.webp",
+    summary: "Meshy 팀은 미니어처 골목의 콘셉트 이미지에서 벽 세 면의 3D 모델을 생성하고, Claude Code의 Opus 5.6으로 Blender에서 벽을 잘라 상자에 맞췄습니다. 팀은 조립용 STL 6개와 슬라이서 설정을 공개했으며 완성 모습은 렌더로 제시했습니다.",
+    impact: "전시 모형을 만들 때는 바깥 치수와 조립 간격을 정하고, 정면 이미지에서 벽별 메시를 만든 뒤 Blender에서 접합부를 맞춥니다. 제작 담당자는 슬라이서에서 벽 두께와 지지대를 확인하고, 부품 한 개를 먼저 출력해 끼워 맞춘 뒤 전체 출력을 승인합니다.",
+    tags: ["#ClaudeCode", "#Meshy", "#Blender", "#3D프린팅"]
+  },
+  {
+    kind: "제품 소식", title: "Beeble Agent 베타 — 타임라인과 노드 합성을 한 프로젝트에서", category: "AI 디자인 뉴스", source: "Beeble", publishedAt: "2026-12-24", collectedAt: "2026-12-28",
+    url: "https://www.youtube.com/watch?v=xMzacNAdguw", thumbnail: "https://i.ytimg.com/vi/xMzacNAdguw/hqdefault.jpg",
+    summary: "Beeble이 촬영 소스로 작업하는 영상 제작용 Agent 베타를 소개했습니다. 에이전트가 타임라인을 편집하고 노드 기반 합성을 구성하며, 작업자는 생성된 합성을 직접 열어 조정할 수 있습니다.",
+    impact: "브랜드 영상의 배경 교체나 조명 수정은 대표 숏 하나에 적용한 뒤 합성 노드와 타임라인을 열어 수정 가능 여부를 확인합니다. 편집자는 인접 숏과의 광원 방향, 피부 톤, 피사체 경계를 대조하고 원래 편집 환경에서 넘겨받은 결과를 검수합니다.",
+    tags: ["#Beeble", "#영상편집", "#노드합성", "#후반제작"]
+  },
+  {
+    kind: "새 기능", title: "Ideogram 4.6 Layerize — 완성 이미지에서 수정 가능한 텍스트와 오브젝트 분리", category: "AI 디자인 뉴스", source: "Ideogram", publishedAt: "2026-12-22", collectedAt: "2026-12-28",
+    url: "https://ideogram.ai/models/ideogram-4.6-layerize/", thumbnail: "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+    summary: "Ideogram이 앱과 API에 평면 이미지를 오브젝트·배경·텍스트 레이어로 나누는 Layerize를 추가했습니다. 가려진 배경을 추정해 채우고, API는 레이어 위치와 쌓임 순서를 반환합니다. 편집 가능한 텍스트는 옵션으로 요청할 수 있습니다.",
+    impact: "편집 원본이 없는 광고를 현지화할 때는 제품과 라벨을 한 레이어로 묶고 헤드라인을 분리해 번역과 가격 수정에 씁니다. 디자이너가 원본과 재조합 결과를 겹쳐 글꼴·자간·로고와 배경 복원 경계를 확인한 뒤 채널별 크기로 확장합니다.",
+    tags: ["#Ideogram", "#레이어분리", "#광고디자인", "#현지화"]
+  },
+  {
+    kind: "새 기능", title: "Runway CLI — 같은 브리프로 모델별 영상 초안 비교", category: "AI 디자인 뉴스", source: "Runway", publishedAt: "2026-12-21", collectedAt: "2026-12-28",
+    url: "https://dev.runway.com/cli", thumbnail: "https://d3phaj0sisr2ct.cloudfront.net/devportal/playground-examples/landing-cli-hero-lantern-poster.jpeg",
+    summary: "Runway가 기존 Dev API에 연결하는 터미널용 CLI를 Apache 2.0으로 공개했습니다. v0.1.0과 v0.1.1이 같은 날 공개됐습니다. 텍스트와 로컬 미디어를 입력으로 이미지·영상 등을 생성하고 결과 파일을 저장할 수 있으며, 생성에는 Dev 계정 크레딧이 듭니다.",
+    impact: "Node.js 20 이상에서 npm으로 @runwayml/cli를 설치하고 runway models list로 가격과 지원 옵션을 확인합니다. 같은 텍스트 브리프로 runway generate text-to-video를 실행해 모델별 짧은 클립을 만든 뒤, 담당자가 제품 형태·카메라 동선·초당 비용을 비교해 본 제작에 쓸 모델을 고릅니다.",
+    tags: ["#Runway", "#CLI", "#프리비주얼", "#모델비교"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "World Labs Martel — 이미지 한 장을 탐색 가능한 3D 환경으로", category: "AI 디자인 뉴스", source: "World Labs", publishedAt: "2026-12-21", collectedAt: "2026-12-28",
+    url: "https://worldlabs.ai/blog/martel", thumbnail: "https://wlt-ai-cdn.art/martel/assets/worlds/261215/previews-261220/01-castle.jpg",
+    summary: "World Labs가 이미지 한 장에서 공간의 형상을 만든 뒤 외관을 입히는 Martel 연구를 공개했습니다. 결과는 3D 가우시안 스플랫 또는 텍스처 메시로 표현되며, 발표는 10m 블록과 평면도에서 장면을 수정하는 데모를 보여 줍니다.",
+    impact: "게임과 전시의 공간 시안을 평가할 때는 입구에서 목표 지점까지 시점을 옮기며 원본에 가려진 면이 어떻게 생성됐는지 확인합니다. 아트 디렉터는 공간 스케일과 동선을, 3D 담당자는 메시 경계와 접합부를 검토해 후속 모델링 범위를 정할 수 있습니다.",
+    tags: ["#WorldLabs", "#Martel", "#3D환경", "#공간디자인"]
+  },
+  {
+    kind: "실무 사례", title: "Cream Productions × Krea — 실사 배우와 생성 배경으로 시대극 제작", category: "AI 디자인 뉴스", source: "Krea", publishedAt: "2026-12-01", collectedAt: "2026-12-28",
+    url: "https://www.krea.ai/blog/cream-productions-mayflower", thumbnail: "https://s.krea.ai/case-studies/cream-mayflower-cover-2.webp",
+    summary: "Cream Productions와 Dark Half는 다큐드라마 Mayflower에서 실제 배우를 촬영하고 바다·선박·계절 배경을 생성해 합성했습니다. Krea는 생성 VFX 적용 분량을 46분으로 소개했으며, 제작진은 선박의 3D 모델로 카메라 각도와 배경을 설계했습니다.",
+    impact: "제품 필름이나 시대물에서 실사와 생성 배경을 합칠 때는 간단한 3D 모형으로 카메라와 광원을 먼저 고정하고, 배우 동선이 포함된 대표 숏으로 합성을 검증합니다. 감독과 합성 담당자는 컷마다 조명 방향과 접촉 그림자, 장소나 시대를 설명하는 소품의 정확성을 확인합니다.",
+    tags: ["#Krea", "#생성VFX", "#실사합성", "#아트디렉션"]
+  },
+  {
     kind: "새 기능", title: "Krea MCP — 클라우드 Blender에서 편집 가능한 3D 장면 렌더링", category: "AI 디자인 뉴스", source: "Krea", publishedAt: "2026-12-24", collectedAt: "2026-12-27",
     url: "https://www.krea.ai/features/gpus", thumbnail: "https://www.krea.ai/_app/ccbe3ba9dd701f81/immutable/assets/hero-city.1ZBDZNq-.webp",
     summary: "Krea MCP가 Claude와 ChatGPT에서 Blender가 설치된 클라우드 GPU를 사용할 수 있게 했습니다. 에이전트는 장면 설명을 받아 정지 이미지나 루프를 렌더링하고 Blender 프로젝트와 스크립트를 저장할 수 있습니다. GPU 사용량은 Krea의 컴퓨트 단위로 과금됩니다.",
