@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "실무 사례", title: "CEMI Media — 51개 샷의 시작 프레임을 승인해 단편 제작", category: "AI 디자인 뉴스", source: "CEMI Media", publishedAt: "2026-12-23", collectedAt: "2026-12-29",
+    url: "https://cemi.media/natividad-2026/", thumbnail: "https://site-media.cemi.media/portfolio/natividad-2026/nat-l02b-tierra-hilada.e29f6245f8.webp",
+    summary: "CEMI Media가 Carlos Miranda Levy의 감독 아래 만든 단편 What Counts를 공개했습니다. 제작 기록에는 스토리보드, 시작 프레임 확정, 샷별 생성과 편집 단계가 담겨 있으며, 가로본 51개 샷 가운데 24개의 제작 클립을 공개했습니다.",
+    impact: "캐릭터가 반복 등장하는 브랜드 단편은 장면별 스토리보드를 만든 뒤 각 샷의 첫 프레임을 승인하고 영상 제작으로 넘어갈 수 있습니다. 아트 디렉터는 인물 비례·의상·광원 방향이 컷 사이에서 이어지는지 확인하고, 편집자는 임시 편집본에서 시선과 동작이 자연스럽게 연결되는지 검수합니다.",
+    tags: ["#스토리보드", "#캐릭터연속성", "#샷설계", "#생성영상"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "FrontierCutBench — 영상 편집 에이전트 13종을 제작 과제 225개로 비교", category: "AI 디자인 뉴스", source: "Einsia AI · Navers Lab", publishedAt: "2026-12-22", collectedAt: "2026-12-29",
+    url: "https://www.prnewswire.com/news-releases/einsia-ai-unveils-frontiercutbench-revealing-the-capabilities-and-limitations-of-ai-agents-in-professional-video-editing-and-creation-302974146.html", thumbnail: "https://mmx.prnewswire.com/media/MS2057774/20261222085003EST_image_2.jpg?id=OA3142090&p=facebook",
+    summary: "Einsia AI 연구진이 모션 그래픽 재현, 인터뷰 편집, 인물 분리 등을 포함한 9개 분야에서 에이전트 13종을 평가했습니다. 연구진의 종합 점수는 최고 56.82점이었고, 머리카락 같은 경계와 영상·오디오의 시간 정렬에서 오류가 보고됐습니다.",
+    impact: "도입을 평가할 때는 기존 모션 그래픽을 재현하는 과제와 장시간 인터뷰를 편집하는 과제를 각각 시험합니다. 편집자는 결과 영상의 컷 전후 맥락과 입 모양·음성 동기를 대조하고, 전달된 프로젝트를 다시 열어 컷과 그래픽을 수정할 수 있는지 확인합니다.",
+    tags: ["#영상편집", "#벤치마크", "#모션그래픽", "#편집핸드오프"]
+  },
+  {
+    kind: "새 기능", title: "Meta Muse — 키프레임을 골라 영상 편집과 장면 연장", category: "AI 디자인 뉴스", source: "Meta", publishedAt: "2026-12-16", collectedAt: "2026-12-29",
+    url: "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/", thumbnail: "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+    summary: "Meta가 Muse 앱에서 영상의 키프레임을 골라 자연어로 변경을 요청하고, 움직임·조명·오디오를 이어 클립을 연장하는 기능을 공개했습니다. Muse Video 2는 개별 클립을 최대 30초로 생성하며, 다음 장면에 이미지나 영상을 참조로 넣을 수 있습니다.",
+    impact: "제품 영상의 조명을 수정할 때는 제품 윤곽과 라벨이 보이는 프레임을 고르고 조명 변경을 지시한 뒤, 수정본의 마지막 동작을 다음 컷으로 연장합니다. 편집자는 수정 지점 양쪽의 반사와 브랜드 색, 클립 연결부의 동작과 음향이 끊기지 않는지 확인합니다.",
+    tags: ["#MetaMuse", "#키프레임", "#영상편집", "#장면연장"]
+  },
+  {
+    kind: "제품 소식", title: "PixVerse V7 — 0.1초 단위로 컷과 동작을 지정하는 영상 모델", category: "AI 디자인 뉴스", source: "PixVerse", publishedAt: "2026-12-15", collectedAt: "2026-12-29",
+    url: "https://pixverse.ai/en/blog/pixverse-unveils-v7", thumbnail: "https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large",
+    summary: "PixVerse가 프롬프트에서 0.1초 단위 타임스탬프로 동작과 컷을 지정하는 V7을 웹·모바일 앱과 API에 출시했습니다. 이미지·영상·오디오를 함께 참조할 수 있고, 베타 모드에서 오디오가 포함된 연속 영상을 최대 60초까지 생성합니다.",
+    impact: "광고 콘티에서 제품 공개와 마지막 문구가 등장할 시점을 표시하고, 승인된 패키지 이미지를 참조로 넣어 짧은 샷부터 시험합니다. 편집자는 실제 프레임에서 동작과 컷이 의도한 타이밍에 맞는지 확인하고, 아트 디렉터는 샷마다 라벨과 패키지 비례를 원본과 대조합니다.",
+    tags: ["#PixVerse", "#타임스탬프", "#멀티레퍼런스", "#광고영상"]
+  },
+  {
+    kind: "실무 사례", title: "Haiku × Wilco — 대본과 샷 설계로 72초 광고 제작", category: "AI 디자인 뉴스", source: "Haiku", publishedAt: "2026-12-11", collectedAt: "2026-12-29",
+    url: "https://haikucontent.com/work/wilco/", thumbnail: "https://haikucontent.com/assets/img/obras/wilco-poster.jpg?v=20261215a",
+    summary: "Haiku가 Wilco의 의뢰로 제작한 72초 광고를 공개했습니다. Adrián Vicén 감독은 제작 전 대본과 무드보드를 바탕으로 샷을 설계했습니다. 제작사 포트폴리오에서 완성 광고를 볼 수 있습니다.",
+    impact: "긴 광고를 생성 영상으로 만들 때는 대본을 샷 목록으로 나누고 각 컷의 구도와 등장 요소를 정한 다음, 핵심 키프레임을 승인해 움직임 제작에 넘길 수 있습니다. 감독과 편집자는 초벌 편집에서 배경과 피사체가 컷 사이에 이어지는지, 각 샷이 대본에서 맡은 정보를 전달하는지 점검합니다.",
+    tags: ["#브랜드필름", "#샷설계", "#무드보드", "#생성영상"]
+  },
+  {
+    kind: "새 기능", title: "Meshy T3 Preview — 사각 면과 목표 면 수를 정해 3D 메시 생성", category: "AI 디자인 뉴스", source: "Meshy", publishedAt: "2026-12-09", collectedAt: "2026-12-29",
+    url: "https://www.meshy.ai/blog/meshy-t3-preview", thumbnail: "https://cdn.meshy.ai/ti_w:3840,q:75/landing-assets/blog/meshy-t3-preview/t3-preview-bust-topology-v2.webp",
+    summary: "Meshy가 Smart Topology에 T3 Preview를 추가했습니다. 이미지 한 장에서 사각 면 최대 1만 5천 개 또는 삼각 면 최대 3만 개를 목표로 메시를 생성합니다. 사각 면은 FBX로 내보낼 수 있으며 GLB가 필요하면 삼각 면을 선택합니다.",
+    impact: "실시간 캐릭터 시안은 정면 레퍼런스와 면 수 예산을 정한 뒤 사각 메시를 생성해 FBX로 넘길 수 있습니다. 3D 담당자는 리깅 전에 얼굴과 관절의 에지 흐름을 확인하고, 어깨와 무릎을 굽혀 실루엣이 뭉개지거나 표면이 접히는 구간을 수정합니다.",
+    tags: ["#Meshy", "#쿼드토폴로지", "#리깅", "#실시간3D"]
+  },
+  {
     kind: "실무 사례", title: "Meshy × Claude Code — 콘셉트 이미지에서 조립용 STL 6개로", category: "AI 디자인 뉴스", source: "Meshy", publishedAt: "2026-12-25", collectedAt: "2026-12-28",
     url: "https://www.meshy.ai/tutorials/3d-printed-book-nook", thumbnail: "https://cdn.meshy.ai/tutorials/3d-printed-book-nook/3d-printed-book-nook-parts-sizes.webp",
     summary: "Meshy 팀은 미니어처 골목의 콘셉트 이미지에서 벽 세 면의 3D 모델을 생성하고, Claude Code의 Opus 5.6으로 Blender에서 벽을 잘라 상자에 맞췄습니다. 팀은 조립용 STL 6개와 슬라이서 설정을 공개했으며 완성 모습은 렌더로 제시했습니다.",
