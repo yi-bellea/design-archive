@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Codex Cloud — 대화 옆에서 iPhone·iPad 앱을 조작하며 미리보기", category: "UI·UX 뉴스", source: "OpenAI Developers", publishedAt: "2026-12-28", collectedAt: "2026-12-30",
+    url: "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446", thumbnail: "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+    summary: "OpenAI가 Codex Cloud에 조작 가능한 iPhone·iPad 앱 미리보기를 추가했습니다. ChatGPT Plus·Pro·Business 사용자는 데스크톱이나 모바일에서 클라우드 작업을 열어 앱을 만들고, 미리보기에서 조작한 뒤 대화로 수정을 요청할 수 있습니다.",
+    impact: "모바일 UX 시안은 클라우드 미리보기에서 핵심 흐름을 직접 조작하고, 막히는 지점마다 변경을 요청해 비교합니다. 디자이너는 검수용 미리보기에서 살핀 상태 전이와 화면 구조를 기록하고, 설치용 빌드를 받은 뒤 실제 기기의 VoiceOver·키보드·안전 영역을 다시 확인합니다.",
+    tags: ["#CodexCloud", "#iOS프로토타입", "#인터랙션", "#접근성"]
+  },
+  {
+    kind: "제품 소식", title: "MAGI-2.5 — 이미지·영상·오디오 참조로 1080p 샷 생성·편집", category: "AI 디자인 뉴스", source: "Higgsfield", publishedAt: "2026-12-28", collectedAt: "2026-12-30",
+    url: "https://higgsfield.ai/blog/magi-2-5-on-higgsfield", thumbnail: "https://cdn.sanity.io/images/s479xw3z/production/515ca542cd75d5faf4b2061012d7f48bdf729184-3302x1857.png",
+    summary: "Sand AI의 MAGI-2.5가 Higgsfield에 출시됐습니다. 참조 모드에서는 이미지 50장, 영상 10개, 오디오 10개까지 넣어 4~30초 분량의 1080p 영상을 만들 수 있습니다. 기존 영상의 배경이나 색을 바꾸거나 시작점과 끝점에 새 장면을 이어 붙일 수 있습니다.",
+    impact: "브랜드 영상은 인물 외형, 카메라 움직임, 오디오의 역할을 참조별로 지정하고 짧은 샷에서 검증한 뒤 길이를 늘립니다. 편집자는 앞뒤로 연장한 경계에서 카메라 진행 방향, 제품 라벨, 소리의 연결이 맞는지 확인합니다.",
+    tags: ["#MAGI", "#멀티레퍼런스", "#장면연장", "#브랜드영상"]
+  },
+  {
+    kind: "새 기능", title: "Higgsfield Genkai — 실사 클립을 새 앵글과 임팩트 프레임으로 애니메이션화", category: "AI 디자인 뉴스", source: "Higgsfield", publishedAt: "2026-12-27", collectedAt: "2026-12-30",
+    url: "https://higgsfield.ai/blog/higgsfield-genkai-live-to-anime", thumbnail: "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/5c42929a5e482aba456f11ac482095adc25f95ec-5760x3240.jpg",
+    summary: "Higgsfield가 3~44초 실사 영상을 애니메이션으로 재구성하는 Genkai를 공개했습니다. 인물·장소 참조 이미지 최대 10장을 추가할 수 있고, 앵글과 컷을 새로 구성한 결과를 480p 또는 1080p로 출력합니다.",
+    impact: "촬영한 동작을 소셜 캠페인용 애니메이션으로 바꿀 때는 실루엣이 분명한 짧은 클립에 승인된 인물과 배경 참조를 넣어 시험합니다. 모션 디자이너는 새 앵글이 동작의 방향과 인과관계를 유지하는지, 강조 프레임이 핵심 동작이나 제품을 가리지 않는지 확인합니다.",
+    tags: ["#Genkai", "#영상스타일변환", "#애니메이션", "#컷편집"]
+  },
+  {
+    kind: "실무 사례", title: "Jack Watson — Claude로 반복 사용 가능한 브랜드 그래픽 도구 제작", category: "디자인 일반", source: "Jack Watson · Nonstop", publishedAt: "2026-12-24", collectedAt: "2026-12-30",
+    url: "https://www.youtube.com/watch?v=AXlJp2kyJKo", thumbnail: "https://i.ytimg.com/vi/AXlJp2kyJKo/maxresdefault.jpg",
+    summary: "브랜드 디자이너 Jack Watson이 Claude Opus 5.6으로 줄무늬 유리 뒤 조명, 손그림의 3D 변환, 블록으로 만든 회전 꽃을 다루는 그래픽 도구 세 가지를 제작했습니다. 영상에서 입력과 초기 실패, 포스터·패스·웹에 적용한 결과를 보여줍니다.",
+    impact: "반복 제작할 브랜드 효과 하나를 골라 입력 이미지와 조절할 값, 적용 매체를 정하고 도구를 만든 뒤 같은 소스로 포스터와 작은 디지털 화면을 시험합니다. 디자이너는 효과를 바꿔도 승인한 색과 실루엣이 유지되는지, 작은 화면에서 텍스트와 그래픽이 서로 가리지 않는지 확인합니다.",
+    tags: ["#ClaudeOpus", "#브랜드시스템", "#그래픽도구", "#프로토타이핑"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "VideoGEAR — 영상 모델이 연속 편집 지시를 지키는지 검증", category: "AI 디자인 뉴스", source: "VideoGEAR 저자 · arXiv", publishedAt: "2026-12-24", collectedAt: "2026-12-30",
+    url: "https://arxiv.org/abs/2612.41416", thumbnail: "https://arxiv.org/html/2612.41416v1/fig1_overview.png",
+    summary: "VideoGEAR 사전 공개 논문은 영상 생성·편집 모델이 반복·되돌리기·순서 변경 등 여섯 종류의 지시 관계를 지키는지 평가했습니다. 공개 모델 10종을 조사했으며, 사람이 채점한 가중 표본에서 지시 관계를 충족한 비율은 10.8%였습니다.",
+    impact: "영상 편집 모델을 도입할 때는 배경 교체와 색상 변경처럼 실제 작업에서 이어지는 지시를 같은 원본으로 시험합니다. 편집자는 단계마다 결과를 저장하고, 순서를 바꾼 버전에서 이전 수정과 보존 대상이 유지되는지 프레임별로 대조합니다.",
+    tags: ["#영상편집", "#벤치마크", "#지시이행", "#편집검수"]
+  },
+  {
+    kind: "실무 사례", title: "Tokyo Night — 채팅에서 연출하고 Houdini와 Unreal로 12개 샷 제작", category: "AI 디자인 뉴스", source: "Higgsfield · VANSY", publishedAt: "2026-12-22", collectedAt: "2026-12-30",
+    url: "https://higgsfield.ai/guides/tokyo-night", thumbnail: "https://static.higgsfield.ai/mcp/guides/20261222/case-study-covers-v5/tokyo-night.webp",
+    summary: "VANSY가 기존 차량·거리 에셋으로 22초짜리 CGI 추격 장면을 만들었습니다. Codex의 GPT-Ada가 Houdini에서 차량과 충돌 효과를 움직였고, 제작팀은 Unreal Engine에서 4K·24fps로 렌더링했습니다. 공식 제작기는 12개 샷 중 3개의 제작 과정과 최종본·클레이 렌더 비교를 공개했습니다.",
+    impact: "CG 프리비주얼은 샷마다 카메라 경로와 피사체 동작을 지정하고 중립 재질 렌더로 먼저 검수한 뒤 재질·조명·합성을 마무리합니다. 감독은 차량이 지면에 닿는지와 컷 간 이동 방향을 확인하고, 수정된 샷만 다시 렌더링해 연결부를 검수합니다.",
+    tags: ["#Codex", "#Houdini", "#UnrealEngine", "#프리비주얼"]
+  },
+  {
     kind: "실무 사례", title: "CEMI Media — 51개 샷의 시작 프레임을 승인해 단편 제작", category: "AI 디자인 뉴스", source: "CEMI Media", publishedAt: "2026-12-23", collectedAt: "2026-12-29",
     url: "https://cemi.media/natividad-2026/", thumbnail: "https://site-media.cemi.media/portfolio/natividad-2026/nat-l02b-tierra-hilada.e29f6245f8.webp",
     summary: "CEMI Media가 Carlos Miranda Levy의 감독 아래 만든 단편 What Counts를 공개했습니다. 제작 기록에는 스토리보드, 시작 프레임 확정, 샷별 생성과 편집 단계가 담겨 있으며, 가로본 51개 샷 가운데 24개의 제작 클립을 공개했습니다.",
