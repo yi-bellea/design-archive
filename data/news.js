@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "Coforge CXNova — 접근성 감사부터 Figma 프로토타입까지 단계별 에이전트", category: "UI·UX 뉴스", source: "Coforge", publishedAt: "2026-12-30", collectedAt: "2026-12-31",
+    url: "https://news.coforge.com/newsroom/press-release/coforge-expands-cxnova-with-hyperspecialized-ai-agents-to-accelerate-digital-experience-design", thumbnail: "https://news.coforge.com/hs-fs/hubfs/AI-Generated%20Media/Images/Ai%20Agents%20With%20Central%20Mobile%20Screen.png?width=1344&height=576&name=Ai%20Agents%20With%20Central%20Mobile%20Screen.png",
+    summary: "Coforge가 기업용 CXNova에 20개 이상의 전문 에이전트를 추가한다고 발표했습니다. 에이전트는 조직의 리서치와 브랜드 가이드를 참조해 기존 경험을 감사하고, Figma로 내보낼 수 있는 인터랙티브 프로토타입을 생성하며, 사용성과 브랜드 준수 여부를 평가합니다.",
+    impact: "기존 서비스 진단에서는 에이전트가 제안한 문제를 실제 사용자 근거와 대조한 뒤 시안을 만들고, Figma에서 팀 라이브러리에 연결된 컴포넌트와 상태를 확인합니다. 출시 전 키보드 조작과 스크린리더 흐름은 담당자가 직접 검수합니다.",
+    tags: ["#CXNova", "#UX감사", "#Figma", "#접근성"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Tangram Arena — 조형 규칙 준수와 실루엣 전달력을 따로 평가", category: "디자인 일반", source: "Tangram Arena 저자 · arXiv", publishedAt: "2026-12-26", collectedAt: "2026-12-31",
+    url: "https://arxiv.org/abs/2612.42529", thumbnail: "https://arxiv.org/html/2612.42529v1/fig1.png",
+    summary: "사전 공개 논문이 에이전트 12종에 탱그램 주제 300개를 주고, 일곱 조각의 배치 규칙과 실루엣의 인식 가능성을 따로 평가했습니다. 에이전트별 평균 디자인 점수는 탐색한 배치 수보다 렌더를 확인한 횟수와 더 강하게 연관됐습니다.",
+    impact: "아이콘이나 픽토그램 자동 제작을 평가할 때는 그리드와 겹침을 규칙으로 검사한 뒤 후보를 여러 크기로 렌더링합니다. 디자이너는 라벨을 가린 상태에서도 의도한 의미가 전달되는지 확인하고 비슷한 아이콘 사이의 오인 가능성을 기록합니다.",
+    tags: ["#시각디자인", "#실루엣", "#벤치마크", "#픽토그램"]
+  },
+  {
+    kind: "실무 사례", title: "Reallusion × 555 Studios — 스턴트 모션캡처를 AI 단편의 샷 가이드로", category: "AI 디자인 뉴스", source: "Reallusion Magazine", publishedAt: "2026-12-24", collectedAt: "2026-12-31",
+    url: "https://magazine.reallusion.com/2026/12/24/2026-virtual-production-summit-reallusion-555-studios-pioneer-3d-guided-ai-in-brazil/amp/", thumbnail: "https://magazine.reallusion.com/wp-content/uploads/2026/12/3D-Guided-AI-Workflow-1024x572.jpg",
+    summary: "Reallusion과 555 Studios가 단편의 스턴트 장면 세 개를 제작한 과정을 공개했습니다. Vicon으로 실제 연기를 캡처하고 iClone 8에서 동선과 카메라를 잡은 뒤, 3D 가이드와 인물 참조 이미지, 상파울루 거리 영상을 AI Studio의 입력으로 사용했습니다.",
+    impact: "캐릭터가 복잡하게 움직이는 장면은 스토리보드에서 동작의 시작과 끝을 정하고, 모션캡처와 3D 블로킹으로 샷 기준을 만듭니다. 연출자는 초안에서 인물의 외형과 의상, 발의 접지, 카메라 방향을 검수한 컷만 고해상도로 제작합니다.",
+    tags: ["#모션캡처", "#프리비주얼", "#iClone", "#캐릭터일관성"]
+  },
+  {
+    kind: "제품 소식", title: "Claude Opus·Sonnet 5.6 — UI 시안 탐색과 구현 화면 검수", category: "AI 디자인 뉴스", source: "Anthropic", publishedAt: "2026-12-21", collectedAt: "2026-12-31",
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", thumbnail: "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+    summary: "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 출시했습니다. 공식 데모에서 Opus는 웹 시안 다섯 가지를 만들었고 Sonnet은 디자인과 구현 화면을 비교해 불일치 11건 중 10건을 수정했습니다. 두 모델은 유료 Claude 앱과 API에 제공되며 Sonnet은 무료 플랜 기본 모델입니다.",
+    impact: "승인된 디자인 시스템과 흐름을 Opus에 주고 시안을 비교한 뒤, 구현 화면과 기준 디자인을 Sonnet에 넘겨 차이 목록을 받습니다. 디자이너는 반응형 레이아웃과 키보드 동작, 토큰·컴포넌트 사용을 확인하고 수정 범위를 승인한 다음 개발에 전달합니다.",
+    tags: ["#ClaudeOpus", "#ClaudeSonnet", "#UI검수", "#디자인핸드오프"]
+  },
+  {
+    kind: "새 기능", title: "Google Flow 에이전트 — 한 대화에서 60초 멀티샷 영상과 부분 수정", category: "AI 디자인 뉴스", source: "Google Labs", publishedAt: "2026-12-15", collectedAt: "2026-12-31",
+    url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/", thumbnail: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+    summary: "Google이 Flow의 개편된 에이전트를 데스크톱 웹의 대상 AI Ultra 구독자에게 먼저 공개했습니다. 한 대화에서 최대 60초 분량의 샷 목록과 모션 그래픽을 구성하고, 완성된 영상에서 타이틀이나 개별 샷을 바꿀 수 있습니다.",
+    impact: "캠페인 영상은 샷 목록과 승인된 로고를 먼저 확정하고, 검수 의견을 컷 단위 수정 요청으로 남깁니다. 편집자는 교체한 샷의 앞뒤 연결과 자막 타이밍을 확인하고, 16:9·9:16·1:1 결과에서 로고와 타이틀이 잘리지 않는지 검수합니다.",
+    tags: ["#GoogleFlow", "#멀티샷", "#모션그래픽", "#부분편집"]
+  },
+  {
+    kind: "실무 사례", title: "Publicis Cozy Wishes — XR 스튜디오 실사와 생성형 VFX를 한 편으로", category: "디자인 일반", source: "Publicis Groupe", publishedAt: "2026-12-09", collectedAt: "2026-12-31",
+    url: "https://www.publicisgroupe.com/en/news/press-releases/publicis-presents-the-cozy-wishes", thumbnail: "https://i.ytimg.com/vi/eiZim27vyF8/maxresdefault.jpg",
+    summary: "Publicis Groupe가 LeTruc과 Prodigious가 제작한 연말 영상 Cozy Wishes를 공개했습니다. 파리 XR 스튜디오에서 촬영한 두 출연자의 연기를 바탕으로, VFX·AI와 합성 작업을 거쳐 자동차 추격전과 우주 등 여러 배경으로 장면을 전환했습니다.",
+    impact: "실사 인물이 여러 생성 배경을 오가는 브랜드 영상은 배우의 시선과 카메라 높이를 촬영 단계에서 기록하고, 배경 후보는 컷 연결을 보며 고릅니다. 합성 검수에서는 인물 경계, 앞뒤 조명 방향, 얼굴과 의상 연속성을 확인합니다.",
+    tags: ["#버추얼프로덕션", "#생성형VFX", "#브랜드영상", "#합성"]
+  },
+  {
     kind: "새 기능", title: "Codex Cloud — 대화 옆에서 iPhone·iPad 앱을 조작하며 미리보기", category: "UI·UX 뉴스", source: "OpenAI Developers", publishedAt: "2026-12-28", collectedAt: "2026-12-30",
     url: "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446", thumbnail: "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
     summary: "OpenAI가 Codex Cloud에 조작 가능한 iPhone·iPad 앱 미리보기를 추가했습니다. ChatGPT Plus·Pro·Business 사용자는 데스크톱이나 모바일에서 클라우드 작업을 열어 앱을 만들고, 미리보기에서 조작한 뒤 대화로 수정을 요청할 수 있습니다.",
