@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "실무 사례", title: "Tonami Komuro — Figma 텍스처를 WebGL 장면으로 옮겨 전환을 조율", category: "UI·UX 뉴스", source: "Tonami Komuro · Codrops", publishedAt: "2026-12-30", collectedAt: "2027-01-01",
+    url: "https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/", thumbnail: "https://tympanus.net/codrops/wp-content/uploads/2026/12/02-collection-before-after-1200x507.png",
+    summary: "Tonami Komuro가 포트폴리오 Ergo [ ]의 초기안과 최종 화면을 공개했습니다. Figma에서 배경과 실루엣의 기본 텍스처를 만들고, AI가 구현한 셰이더의 조절값을 브라우저에서 직접 다듬었습니다. Collection은 평평한 벽에서 여러 개구부가 있는 3D 공간으로 바꿨습니다.",
+    impact: "몰입형 웹에서 먼저 입력 방식과 장면 전환을 정하고, Figma 텍스처를 구현에 넘길 때 왜곡·빛·속도를 따로 조절할 수 있게 요청합니다. 디자이너는 스크롤 중 가독성과 탐색 단서가 유지되는지 보고, 저사양 기기와 모션 감소 환경의 전환도 확인합니다.",
+    tags: ["#Figma", "#WebGL", "#셰이더", "#스크롤인터랙션"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "Deshi Ad Studio — 생성형 광고 초안을 현지 구매자와 장면별로 검수", category: "UI·UX 뉴스", source: "Deshi Ad Studio 저자 · arXiv", publishedAt: "2026-12-28", collectedAt: "2027-01-01",
+    url: "https://arxiv.org/abs/2612.44419", thumbnail: "https://arxiv.org/html/2612.44419v1/images/new_frames_labeled_zoom.png",
+    summary: "방글라데시 참여자 34명과의 인터뷰에서 판매자의 광고 의도와 구매자의 해석이 어긋나는 사례를 확인했습니다. 연구진은 구매자가 장면별로 문제를 표시하고 판매자가 초안을 수정할 수 있는 도구를 만들었으며, 26명의 참여자로 평가했습니다.",
+    impact: "지역 캠페인은 장면별 의도를 먼저 기록하고, 제작팀 외 현지 검수자에게 초안을 보여 줘 어색한 생활상과 신뢰를 떨어뜨리는 표현을 장면에 표시하게 합니다. 아트 디렉터는 어떤 의견을 반영했는지 기록하고 수정본에서 의도와 해석이 가까워졌는지 다시 확인합니다.",
+    tags: ["#생성형광고", "#현지화", "#사용자리서치", "#콘텐츠검수"]
+  },
+  {
+    kind: "새 기능", title: "Ideogram Canvas — 캠페인 제작 단계를 노드로 연결하고 일괄 실행", category: "AI 디자인 뉴스", source: "Ideogram", publishedAt: "2026-12-23", collectedAt: "2027-01-01",
+    url: "https://ideogram.ai/tools/canvas/", thumbnail: "https://storage.googleapis.com/ideogram-static/website/images/d0692f7d129f139c.webp",
+    summary: "Ideogram이 프롬프트, 참조 이미지와 이미지·영상·3D 도구를 노드로 연결하는 Canvas를 공개했습니다. 중간 단계만 다시 실행하거나 이미지·프롬프트 조합을 일괄 처리할 수 있습니다.",
+    impact: "캠페인 변형을 만들 때는 승인된 상품 이미지와 편집 지시를 입력으로 분리하고, 대표 언어와 비율에서 중간 결과를 먼저 검수합니다. 전체 조합 실행 뒤에는 상품 형태와 로고가 유지됐는지, 번역 문구가 각 비율의 안전 영역에 들어가는지 확인합니다.",
+    tags: ["#Ideogram", "#노드워크플로", "#일괄제작", "#캠페인현지화"]
+  },
+  {
+    kind: "제품 소식", title: "Elyx — 캔버스 디자인과 구현 코드를 같은 Git 저장소에서 검토", category: "UI·UX 뉴스", source: "Elyx", publishedAt: "2026-12-17", collectedAt: "2027-01-01",
+    url: "https://elyx.design/updates/launch", thumbnail: "https://elyx.design/_next/static/immutable/media/launch.0owvhg91mkj8l.jpg",
+    summary: "Elyx가 평문 .elyx 파일을 사용하는 데스크톱 디자인 편집기와 CLI를 출시했습니다. 캔버스에서 컴포넌트와 토큰을 편집하고, Claude Code·Codex 플러그인이나 CLI에서 같은 파일을 읽고 수정할 수 있습니다.",
+    impact: "프로토타입 한 화면을 별도 Git 브랜치에서 시작해 토큰·컴포넌트 변경과 구현 변경을 함께 검토합니다. 디자이너는 파일 차이와 렌더를 대조하고, 개발 전달 전 반응형 크기와 포커스·비활성 상태가 의도대로 표시되는지 확인합니다.",
+    tags: ["#Elyx", "#디자인시스템", "#Git", "#디자인핸드오프"]
+  },
+  {
+    kind: "실무 사례", title: "Plyed Mittel Grotesk — 기준 글자와 토큰으로 가변 브랜드 서체 제작", category: "디자인 일반", source: "Federico Valla · Codrops", publishedAt: "2026-12-17", collectedAt: "2027-01-01",
+    url: "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/", thumbnail: "https://tympanus.net/codrops/wp-content/uploads/2026/11/mittel-grotesk-09-font-in-use.jpg",
+    summary: "Plyed가 Paper에 서체의 세로 메트릭을 토큰으로 정하고 H·O·n·o를 손으로 그렸습니다. Claude는 Paper MCP로 기본 라틴 글자와 변형을 확장했고, 제작팀이 윤곽을 수정한 뒤 굵기·폭·라운드 축을 갖춘 가변 서체를 내보냈습니다.",
+    impact: "브랜드 서체는 기준 글자, 이름을 붙인 아트보드, 높이·획 두께 토큰을 먼저 확정한 뒤 에이전트에 글자군 확장을 맡깁니다. 디자이너는 축 양끝과 중간값에서 곡선·자간·획 연결을 확인하고, 실제 헤드라인과 작은 화면에서도 읽히는지 검수합니다.",
+    tags: ["#Claude", "#PaperMCP", "#가변서체", "#브랜드타이포그래피"]
+  },
+  {
+    kind: "새 기능", title: "Paper 컴포넌트 — 에이전트로 코드와 캔버스의 상태·변형 연결", category: "UI·UX 뉴스", source: "Paper", publishedAt: "2026-12-15", collectedAt: "2027-01-01",
+    url: "https://paper.design/blog/components", thumbnail: "https://paper.design/_next/static/immutable/media/components-hero-mobile.2vaja7me7hx_8.webp",
+    summary: "Paper가 props·슬롯·오버라이드를 지원하는 JSX 기반 컴포넌트를 공개했습니다. 에이전트가 기존 코드에서 컴포넌트를 가져오며 원본 위치를 기록할 수 있고, 초기 버전의 기본 컴포넌트 편집은 주로 에이전트를 통해 이뤄집니다.",
+    impact: "버튼처럼 상태가 분명한 컴포넌트 하나를 코드에서 가져와 캔버스에서 기본·호버·포커스·비활성을 펼쳐 봅니다. 디자이너와 개발자는 이름과 토큰, 슬롯 동작을 대조하고 키보드 포커스가 실제 구현에서도 드러나는지 확인한 뒤 적용 범위를 넓힙니다.",
+    tags: ["#Paper", "#컴포넌트", "#디자인시스템", "#접근성"]
+  },
+  {
     kind: "새 기능", title: "Coforge CXNova — 접근성 감사부터 Figma 프로토타입까지 단계별 에이전트", category: "UI·UX 뉴스", source: "Coforge", publishedAt: "2026-12-30", collectedAt: "2026-12-31",
     url: "https://news.coforge.com/newsroom/press-release/coforge-expands-cxnova-with-hyperspecialized-ai-agents-to-accelerate-digital-experience-design", thumbnail: "https://news.coforge.com/hs-fs/hubfs/AI-Generated%20Media/Images/Ai%20Agents%20With%20Central%20Mobile%20Screen.png?width=1344&height=576&name=Ai%20Agents%20With%20Central%20Mobile%20Screen.png",
     summary: "Coforge가 기업용 CXNova에 20개 이상의 전문 에이전트를 추가한다고 발표했습니다. 에이전트는 조직의 리서치와 브랜드 가이드를 참조해 기존 경험을 감사하고, Figma로 내보낼 수 있는 인터랙티브 프로토타입을 생성하며, 사용성과 브랜드 준수 여부를 평가합니다.",
