@@ -1,6 +1,48 @@
 // 뉴스 전용 규칙은 NEWS.md를 따릅니다. 최신 항목이 위에 오도록 발행일순 렌더링됩니다.
 let designNews = [
   {
+    kind: "새 기능", title: "FigmaMCP 0.1.46 — 에이전트가 읽은 뒤 사람이 편집한 속성 보호", category: "UI·UX 뉴스", source: "FigmaMCP 개발팀", publishedAt: "2026-12-31", collectedAt: "2027-01-02",
+    url: "https://github.com/MrCoder/figmamcp-releases/releases/tag/v0.1.46", thumbnail: "https://figmamcp.dev/assets/figmamcp-agent-editing.webp",
+    summary: "서드파티 로컬 플러그인 FigmaMCP가 에이전트의 마지막 읽기 이후 사람이 바꾼 프로토타입 연결, 채우기, 획, 효과, 스타일, 텍스트를 덮어쓰지 않도록 업데이트했습니다. 충돌한 편집은 거부될 수 있으며, 에이전트가 최신 상태를 다시 읽을 수 있습니다.",
+    impact: "업데이트 후 Figma 플러그인 패널과 Claude Code 또는 Codex를 다시 열고, 테스트 프레임에서 수정할 레이어와 속성을 지정합니다. 편집이 거부되면 최신 상태를 읽어 변경 범위를 좁힙니다. 디자이너는 함께 편집한 화면의 프로토타입 분기와 텍스트 강조가 보존됐는지 확인합니다.",
+    tags: ["#FigmaMCP", "#동시편집", "#프로토타이핑", "#ClaudeCode"]
+  },
+  {
+    kind: "새 기능", title: "Wonderblok 0.7.0 — 에이전트 디자인 규칙과 변경 내역을 캔버스에서 검토", category: "UI·UX 뉴스", source: "Wonderblok · Reka", publishedAt: "2026-12-30", collectedAt: "2027-01-02",
+    url: "https://github.com/Reka-ID/wonderblok-releases/releases/tag/v0.7.0", thumbnail: "https://www.wonderblok.app/marketing/home/hero-light.webp",
+    summary: "Wonderblok이 디자인 규칙을 개별로 켜고 끄거나 강도를 지정해 컴포넌트에 연결할 수 있게 했습니다. 채팅에서 에이전트의 변경 내역을 확인할 수 있으며, 웹사이트의 색상·글꼴·간격·모서리 값에서 토큰을 추출할 수 있습니다. 라이트·다크 화면을 갖춘 Pilar 스타터 키트도 추가했습니다.",
+    impact: "기존 사이트의 토큰 후보를 가져와 팀이 승인한 역할 이름과 값에 매핑한 뒤, 컴포넌트 하나에 적용 규칙을 연결합니다. 화면을 수정한 후에는 변경 내역과 인스턴스를 대조하고 라이트·다크에서 대비와 상태를 검수합니다. 여러 사람이 같은 규칙을 수정하면 마지막 변경이 적용되므로 리뷰에서 규칙 차이도 확인합니다.",
+    tags: ["#Wonderblok", "#디자인토큰", "#디자인시스템", "#에이전트검수"]
+  },
+  {
+    kind: "실무 사례", title: "코카콜라 중앙아시아 — 한 가지 니트 질감으로 두 시장의 새해 영상 9편 제작", category: "디자인 일반", source: "Higgsfield · Coca-Cola Creators Hub", publishedAt: "2026-12-28", collectedAt: "2027-01-02",
+    url: "https://higgsfield.ai/creator-hub/case-studies/coca-cola-new-year-films-higgsfield", thumbnail: "https://cdn.sanity.io/images/s479xw3z/production/febb04a364173b4d8f42638a04e13960fbb6a96d-1920x1080.jpg",
+    summary: "코카콜라 마케팅팀이 카자흐스탄용 5편과 우즈베키스탄용 4편을 Higgsfield로 24일 동안 제작했습니다. 인물마다 앞·옆·뒤 참조 시트를 만들고, 니트 질감을 의상과 배경 소품에 공통 적용한 뒤 장면별로 여러 테이크를 비교했습니다.",
+    impact: "지역별 캠페인은 공통 캐릭터 시트와 재질 기준을 먼저 승인하고, 장소·소품·행동은 현지 이야기별로 정리합니다. 편집 전 각 시장의 검수자가 생활 묘사와 브랜드 노출을 확인하고, 아트 디렉터는 선택한 테이크 사이에서 얼굴과 질감이 이어지는지 점검합니다.",
+    tags: ["#코카콜라", "#캠페인현지화", "#캐릭터일관성", "#AI영상"]
+  },
+  {
+    kind: "리서치·업계 동향", title: "GIFGen-Bench — 프레임 화질과 움직임·루프 품질을 따로 평가", category: "AI 디자인 뉴스", source: "GIFGen-Bench 저자 · arXiv", publishedAt: "2026-12-28", collectedAt: "2027-01-02",
+    url: "https://arxiv.org/abs/2612.44940", thumbnail: "https://arxiv.org/html/2612.44940v1/agent_workflow_simple.png",
+    summary: "사전 공개 논문이 텍스트·정지 이미지·기존 GIF를 입력으로 쓰는 205개 과제로 이미지 모델 16종을 평가했습니다. 장면 간 일관성이 높아도 루프 연결이 매끄럽지 않은 경우가 많았고, 프레임 계획과 컷 분할·검수를 추가한 방식은 적용한 10개 모델에서 평균 8.1점 높았습니다.",
+    impact: "스티커나 짧은 반복 모션은 필요한 프레임 수와 동작의 시작·끝을 먼저 정합니다. 디자이너는 움직임이 요청한 박자에 맞는지, 고정 카메라가 흔들리는지, 마지막 프레임에서 첫 프레임으로 넘어갈 때 튀는지를 실제 재생 속도로 따로 검수합니다.",
+    tags: ["#GIF", "#모션디자인", "#루프", "#벤치마크"]
+  },
+  {
+    kind: "실무 사례", title: "GRID Content × Britânia — 연령별 인물 시트와 제품 사진으로 시대가 다른 샷 연결", category: "디자인 일반", source: "Higgsfield · GRID Content", publishedAt: "2026-12-26", collectedAt: "2027-01-02",
+    url: "https://higgsfield.ai/creator-hub/case-studies/grid-content-britania-family-story", thumbnail: "https://cdn.sanity.io/images/s479xw3z/production/d210b02cfb1056d27557c3b88799c77034abf6ce-1600x900.png",
+    summary: "GRID Content가 1970년부터 2026년까지 이어지는 Britânia 광고를 17일 만에 완성했습니다. 연령별 인물 시트를 따로 만들고 브랜드 사진과 카탈로그를 바탕으로 옛 가전과 소품을 재현했습니다. 약 60개의 재사용 참조를 조합해 97초 영상을 제작했습니다.",
+    impact: "시대가 바뀌는 영상은 인물의 눈·코처럼 유지할 특징과 연령별로 달라지는 특징을 시트에 구분합니다. 브랜드 담당자가 제품 형태·모델명·로고가 반영된 스틸을 승인한 뒤 영상을 만들고, 편집자는 컷 사이에서 얼굴과 소품이 달라지거나 손이 로고를 가리는지 확인합니다.",
+    tags: ["#브랜드영상", "#참조시트", "#제품재현", "#아트디렉션"]
+  },
+  {
+    kind: "제품 소식", title: "Source by Webflow 비공개 베타 — 브랜드 컴포넌트와 CMS로 사이트 제작", category: "UI·UX 뉴스", source: "Webflow", publishedAt: "2026-12-21", collectedAt: "2027-01-02",
+    url: "https://webflow.com/blog/source-notes-now-in-beta", thumbnail: "https://cdn.prod.website-files.com/687e8d1b96312cc631cafec7/6b1c50b945ab6c99925c793b_source-beta_blog-thumbnail.jpg",
+    summary: "Webflow가 Source 비공개 베타를 기존 연구 프리뷰 참여자에게 제공하고 1월부터 대상을 매주 확대한다고 발표했습니다. 기존 코드베이스 없이 프롬프트로 사이트를 시작하고, 브랜드 컴포넌트와 헤드리스 CMS를 사용해 페이지를 생성한 뒤 시각 편집할 수 있습니다.",
+    impact: "콘텐츠 중심 사이트는 먼저 CMS 필드와 승인 컴포넌트를 정하고, 샘플 데이터로 목록과 상세 페이지를 생성해 봅니다. 게시 전 디자이너는 누락 필드와 긴 제목에서 레이아웃이 무너지지 않는지 확인하고, 운영자는 에이전트가 연결 도구에서 읽거나 수정할 수 있는 범위를 점검합니다.",
+    tags: ["#WebflowSource", "#헤드리스CMS", "#디자인시스템", "#웹제작"]
+  },
+  {
     kind: "실무 사례", title: "Tonami Komuro — Figma 텍스처를 WebGL 장면으로 옮겨 전환을 조율", category: "UI·UX 뉴스", source: "Tonami Komuro · Codrops", publishedAt: "2026-12-30", collectedAt: "2027-01-01",
     url: "https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/", thumbnail: "https://tympanus.net/codrops/wp-content/uploads/2026/12/02-collection-before-after-1200x507.png",
     summary: "Tonami Komuro가 포트폴리오 Ergo [ ]의 초기안과 최종 화면을 공개했습니다. Figma에서 배경과 실루엣의 기본 텍스처를 만들고, AI가 구현한 셰이더의 조절값을 브라우저에서 직접 다듬었습니다. Collection은 평평한 벽에서 여러 개구부가 있는 3D 공간으로 바꿨습니다.",
